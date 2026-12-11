@@ -368,6 +368,19 @@ dialog#lb[open]{display:flex;flex-direction:column;align-items:center;gap:12px}
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
   .reel{animation:none!important}
 }
+
+/* Language selector: shares the floating navigation's typography and palette. */
+.nav-actions{display:flex;align-items:center;gap:10px;flex:none}
+.language-switch{display:flex;gap:2px;padding:3px;border:1px solid var(--line);border-radius:999px;background:var(--surface)}
+.language-switch button{border:0;background:transparent;border-radius:999px;min-width:38px;min-height:38px;padding:7px;font-family:var(--f-mono);font-size:.74rem;font-weight:500}
+.language-switch button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+@media(max-width:860px){.links a{padding-inline:9px}}
+@media(max-width:400px){
+.nav{padding-left:12px;gap:6px}.brand{font-size:.89rem}
+.nav-actions{gap:5px}.nav-actions>.btn{padding:11px 12px;font-size:.82rem}
+.language-switch button{min-width:32px;min-height:36px;padding:5px}
+}
+
 </style>
 </head>
 <body>
@@ -379,7 +392,13 @@ dialog#lb[open]{display:flex;flex-direction:column;align-items:center;gap:12px}
     <a href="#trabajos">Trabajos</a>
     <a href="#sobre-mi">Sobre mí</a>
   </nav>
-  <a class="btn btn-accent" href="#contacto">Contacto</a>
+  <div class="nav-actions">
+    <div class="language-switch" role="group" aria-label="Idioma">
+      <button type="button" data-language="es" lang="es" aria-label="Español" aria-pressed="true">ES</button>
+      <button type="button" data-language="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+    </div>
+    <a class="btn btn-accent" href="#contacto">Contacto</a>
+  </div>
 </header>
 
 <section class="hero" id="inicio" aria-label="Presentación">
@@ -909,6 +928,94 @@ $('#copy').addEventListener('click',function(){
   if('IntersectionObserver' in window){new IntersectionObserver(function(en){visible=en[0].isIntersecting;visible?start():stop()}).observe(hero)}
   start();
 })();
+</script>
+<script>
+
+/* Bilingual copy. Original text is retained per node so switching never rebuilds
+   galleries, dialogs, videos or the animated canvas. Storage is optional. */
+(function(){
+  'use strict';
+  var translations={"Secciones":"Sections","Lo que hago":"What I do","Trabajos":"Work","Sobre mí":"About me","Contacto":"Contact","Presentación":"Introduction","Diseñadora":"Designer","Portafolio 2026":"Portfolio 2026","Diseño, video, presentaciones corporativas y experiencia de usuario para marcas que quieren sentirse únicas.":"Design, video, corporate presentations and user experiences for brands that want to stand out.","Ver trabajos ↗":"View work ↗","Quién soy":"About me","Diseño y edición audiovisual":"Design & video editing","Áreas":"Expertise","Lo que hago,":"What I do,","de la idea a la pieza final.":"from the first idea to the finished piece.","Elegí un área y te llevo a sus trabajos. Deslizá para ver las demás.":"Choose an area to explore the work. Swipe to discover more.","Área anterior":"Previous area","Área siguiente":"Next area","Proyecto destacado":"Featured project","Proyecto destacado · Diseño web":"Featured project · Web design","Sitio web de un estudio de Pilates en Barcelona. Reservas, packs de clases, tienda y reseñas en un recorrido simple.":"A website for a Pilates studio in Barcelona. Bookings, class packages, a shop and reviews in one seamless experience.","Visitar el sitio ↗":"Visit website ↗","Ver el recorrido":"Explore the project","Experiencias":"Experiences","Pilates, nutrición, osteopatía y masaje terapéutico":"Pilates, nutrition, osteopathy and therapeutic massage","Reservas":"Bookings","Online, desde la web y desde la app":"Online, through the website or app","Packs":"Class packages","Mini, Medium y Full":"Mini, Medium and Full","Tienda":"Shop","Merchandising de la marca":"Branded merchandise","Reseñas":"Reviews","Opiniones de clientes en Google":"Customer reviews on Google","Comunidad":"Community","Clases reducidas y cercanas":"Small classes with a personal touch","Cada proyecto,":"Every project,","con su recorrido":"with a story to tell","Abrí un proyecto para ver cómo se pensó: del problema al resultado.":"Open a project to explore the thinking behind it, from the challenge to the outcome.","Filtrar por área":"Filter by expertise","Piezas":"Selected","varias":"social content","Planificación y diseño para Instagram. Pasá el mouse para frenar la cinta.":"Content planning and design for Instagram. Hover over the gallery to pause it.","Ediciones":"Video editing","Video para redes,":"Video for social media,","YouTube y publicidad":"YouTube and advertising","Cada edición nace de reuniones con el cliente para definir objetivos y lineamientos de marca.":"Every edit starts with client meetings to define the goals and brand guidelines.","Entre el diseño, el video y":"Bringing together design, video and","la experiencia de usuario":"user experience","Soy diseñadora multimedia. Me formé en la Lic. de Cine y Televisión en la UNC y, desde el diseño gráfico, en la Tecnicatura en Diseño Gráfico Digital de la UTN. Integro las dos formaciones para cruzar conocimiento.":"I’m a multimedia designer with a background in Film and Television at the National University of Córdoba (UNC) and Digital Graphic Design at the National Technological University (UTN). I bring both disciplines together in my work.","Uso inteligencia artificial para probar ideas más rápido y siempre con un proceso detrás: brief, research, prototipo y resultado. Me gusta el trabajo en equipos que mezclan perfiles.":"I use AI to explore ideas faster, always guided by a clear process: briefing, research, prototyping and delivery. I enjoy working in multidisciplinary teams.","Herramientas que uso":"My toolkit","Experiencia":"Experience","Formación":"Education & training","Trabajemos juntos":"Let’s work together","Mail":"Email","Copiar":"Copy","Copiado":"Copied","Seleccionado":"Selected","Escribir ↗":"Message me ↗","Abrir ↗":"Open ↗","© 2026 Shirley Giuliano · Diseñadora":"© 2026 Shirley Giuliano · Designer","Volver arriba ↑":"Back to top ↑","Imagen ampliada":"Enlarged image","Anterior":"Previous","Siguiente":"Next","Cerrar":"Close","Diseño UX y web":"UX & web design","Apps, flujos y landing pages pensados desde la experiencia de usuario: brief, research, wireframes y diseño final.":"Apps, user flows and landing pages built around the user experience: briefing, research, wireframes and final design.","Planificación y diseño de piezas para Instagram, con fotografía de producto y apoyo de IA para anticipar el resultado.":"Instagram content planning and design, combining product photography with AI to preview creative concepts.","Edición de video":"Video editing","Videos para redes, YouTube y publicidad, con material propio, del cliente o de archivo.":"Video for social media, YouTube and advertising, using original footage, client assets or stock material.","Presentaciones corporativas":"Corporate presentations","Presentaciones en PowerPoint con jerarquía clara y recursos gráficos propios. Por confidencialidad de los clientes, no se muestran públicamente.":"PowerPoint presentations with a clear visual hierarchy and custom graphics. These projects are kept private to respect client confidentiality.","Confidencial":"Confidential","Todos":"All","UX/UI y web":"UX/UI & web","Wepsys LATAM · Presentación":"Wepsys LATAM · Introduction","Wooden · Video de marca":"Wooden · Brand video","Messi despedida":"Messi farewell","Objetivos semanales":"Weekly goals","Ecogas · Presentación corporativa":"Ecogas · Corporate presentation","Diseño web · WordPress":"Web design · WordPress","Sitio web de un estudio de Pilates en Barcelona: reservas, packs, tienda y reseñas.":"A website for a Pilates studio in Barcelona: bookings, class packages, a shop and reviews.","Sitio web de Pampa Studio, un estudio de Pilates en Barcelona con clases reducidas, instructores profesionales y una comunidad cercana.":"A website for Pampa Studio, a Pilates studio in Barcelona offering small classes, professional instructors and a welcoming community.","El sitio":"The website","Presenta el estudio y sus experiencias (Pilates Reformer y Tower, nutrición, osteopatía y masaje terapéutico) y lleva a cada visitante a reservar.":"The site introduces the studio and its services—Reformer and Tower Pilates, nutrition, osteopathy and therapeutic massage—and guides visitors towards booking.","Qué puede hacer el visitante":"What visitors can do","El recorrido del sitio resuelve lo que más se busca en un estudio:":"The website makes it easy to find everything visitors need from a studio:","Reservar clases online":"Book classes online","Comprar packs de clases: Mini, Medium y Full":"Buy class packages: Mini, Medium and Full","Comprar merchandising de la marca en la tienda":"Shop for branded merchandise","Leer reseñas de clientes en Google":"Read customer reviews on Google","Descargar la app para reservar y anotarse en la lista de espera":"Download the app to book classes and join the waiting list","Herramientas":"Tools","Construido en WordPress con Elementor.":"Built with WordPress and Elementor.","Diseño web · Landing":"Web design · Landing page","Página completa":"Full page","Landing para una desarrolladora inmobiliaria de Córdoba: proyectos, inversión y trayectoria.":"A landing page for a property developer in Córdoba, showcasing projects, investment opportunities and company history.","Landing page para REGAM, empresa argentina con más de 50 años de trayectoria en construcción y desarrollo inmobiliario, nacida en Córdoba.":"A landing page for REGAM, an Argentine construction and property development company founded in Córdoba with over 50 years of experience.","La página completa":"The full page","Recorré el diseño de arriba hacia abajo.":"Explore the full design from top to bottom.","Diseño completo de la landing de REGAM":"Full landing page design for REGAM","Estructura":"Structure","La página ordena el mensaje de la empresa en bloques claros.":"The page presents the company’s message in clearly defined sections.","Portada con la propuesta de valor: “Somos desarrollo”":"Hero section featuring the value proposition: “We are development”","Emprendimientos en curso, en carrusel":"A carousel of current developments","Invertí con REGAM: el proceso en seis etapas, de la demanda a la operación":"Invest with REGAM: a six-stage process, from demand analysis to operation","Trayectoria, historia y cifras":"Company background, history and key figures","Formulario de contacto":"Contact form","Landing para una consultora de comunicación y marketing político con sedes en tres países.":"A landing page for a political communications and marketing consultancy with offices in three countries.","Landing page para POLITICS, compañía de comunicación y marketing político con casa central en Córdoba y sedes en Santo Domingo y Miami.":"A landing page for POLITICS, a political communications and marketing company headquartered in Córdoba, with offices in Santo Domingo and Miami.","Diseño completo de la landing de Politics":"Full landing page design for Politics","Una página sobria, con tipografía editorial y un acento dorado.":"A refined page with editorial typography and gold accents.","Portada: estrategia, comunicación y datos para construir liderazgo político":"Hero section: strategy, communication and data to build political leadership","Capacidades y servicios":"Capabilities and services","Politics insights: análisis y reflexión":"Politics insights: analysis and perspectives","Partners y mapa de sedes":"Partners and an office location map","Anuncios y un video para una empresa de gestión y transporte de residuos.":"Ads and a video for a waste management and transport company.","Envairo es una empresa de gestión y transporte de residuos para empresas, con servicio en CABA y AMBA y en Neuquén y Río Negro.":"Envairo provides waste management and transport services for businesses in Buenos Aires and its metropolitan area, as well as Neuquén and Río Negro.","Las piezas":"The designs","Tres anuncios verticales con un mensaje claro y un llamado a la acción en cada uno.":"Three portrait-format ads, each with a clear message and call to action.","El video":"The video","Video vertical para redes.":"Portrait-format video for social media.","Posts para el Instagram de una marca de tecnología que vende online a todo el país.":"Instagram posts for a technology retailer serving customers nationwide through its online store.","Globaltech es una marca comercial que vende productos de tecnología por internet y para todo el país. Acá hay algunos de los posts realizados para su Instagram.":"Globaltech is a technology retailer with an online store serving customers nationwide. This selection showcases posts created for its Instagram account.","La marca":"The brand","Industria comercial. Tecnología con venta online y alcance nacional.":"Retail. Technology products sold online nationwide.","Posts para Instagram con planificación y diseño: consejos de uso y productos destacados.":"Instagram content planning and design, featuring practical tips and product highlights.","Restyling de redes para una marca de marroquinería, con la fotografía de producto al frente.":"A social media refresh for a leather goods brand, with product photography taking centre stage.","Tienda Rodi vende productos de marroquinería en la provincia de Córdoba. Se trabajó el restyling de sus redes sociales, priorizando la fotografía de producto y un estilo más cuidado.":"Tienda Rodi sells leather goods in the province of Córdoba. The social media refresh puts product photography first and introduces a more polished visual style.","Industria comercial. Marroquinería para la provincia de Córdoba.":"Retail. Leather goods for customers in the province of Córdoba.","Restyling":"Visual refresh","Placas con la estética ya aplicada, con la fotografía de producto como eje. Incluye formatos de post y de historia.":"Designs applying the refreshed visual identity, centred on product photography. Includes feed posts and Stories.","IA para anticipar el resultado":"Using AI to preview the result","Algunas piezas se pensaron con IA, específicamente con Gemini. Así se pudo mostrar el resultado de ciertos productos antes de la producción fotográfica, y el cliente pudo ver la estética que se buscaba.":"Some concepts were developed using AI, specifically Gemini. This made it possible to preview selected products before the photoshoot and show the client the intended visual direction.","Piezas y un video de presentación para una empresa de tecnología y outsourcing.":"Social media designs and an introductory video for a technology and outsourcing company.","Wepsys LATAM es una empresa de tecnología y outsourcing. Estas son las piezas para sus redes y un video de presentación.":"Wepsys LATAM is a technology and outsourcing company. This project includes social media designs and an introductory video.","Una línea gráfica oscura y tecnológica, con el naranja de la marca como acento.":"A dark, technology-inspired visual style, accented with the brand’s signature orange.","Video de presentación en formato vertical.":"A portrait-format introductory video.","Piezas y un video para una marca de muebles y accesorios de madera para bebés y niños.":"Social media designs and a video for a brand of wooden furniture and accessories for babies and children.","Wooden es una marca de muebles y accesorios de madera para bebés y niños. Posts de consejos y de producto, con un estilo cálido y trazos dibujados a mano, y un video de marca.":"Wooden makes wooden furniture and accessories for babies and children. The project includes tips and product posts with warm visuals and hand-drawn details, alongside a brand video.","Un checklist para guardar, un combo de producto y una pieza de producto: el mismo estilo cálido en todas.":"A saveable checklist, a product bundle and a product feature, all sharing the same warm visual style.","Video vertical con textos en pantalla, pensado para redes.":"Portrait-format video with on-screen text, created for social media.","Tres videos verticales para redes, con presentadora y subtítulos.":"Three portrait-format social media videos featuring a presenter and subtitles.","Videos verticales para las redes de Grandiet.":"Portrait-format videos for Grandiet’s social media channels.","Los videos":"The videos","Tres piezas de entre 8 y 27 segundos, pensadas para verse en el celular.":"Three videos ranging from 8 to 27 seconds, designed for mobile viewing.","Dos videos verticales con tipografía en movimiento.":"Two portrait-format videos featuring animated typography.","Videos verticales para ISMC, con textos animados sobre imágenes en blanco y negro y en color.":"Portrait-format videos for ISMC, with animated text over black-and-white and colour imagery.","Dos piezas para redes, con el mensaje escrito en pantalla.":"Two social media videos with on-screen messaging.","Video horizontal de presentación corporativa.":"A landscape-format corporate introduction video.","Video de presentación corporativa para Ecogas, en formato horizontal.":"A landscape-format corporate introduction video for Ecogas.","Formato horizontal de 16:9.":"16:9 landscape format.","Más videos":"More videos","Más videos para redes":"More social media videos","Ecommerce Trama, Messi despedida, Objetivos semanales y Villa María Conecta.":"Ecommerce Trama, Messi farewell, Weekly goals and Villa María Conecta.","Cuatro videos verticales para redes, de entre 11 y 49 segundos.":"Four portrait-format social media videos, ranging from 11 to 49 seconds.","Cada pieza con su propio ritmo y estilo.":"Each video has its own rhythm and style.","Diseño":"Design","IA":"AI","Recursos":"Resources","Presentaciones":"Presentations","Dic 2025 – hoy":"Dec 2025 – Present","Ago 2023 – 2025":"Aug 2023 – 2025","Oct 2022 – Jun 2023":"Oct 2022 – Jun 2023","Ago 2017 – Sep 2018":"Aug 2017 – Sep 2018","Agencia de publicidad":"Advertising agency","Agencia de marketing":"Marketing agency","Emprendimiento en Instagram":"Instagram business","Diseño y edición de piezas y videos audiovisuales para redes, campañas y anuncios. Presentaciones corporativas.":"Design and video editing for social media, campaigns and advertising. Corporate presentations.","Diseño gráfico y audiovisual para campañas digitales (Google Ads, Meta Ads). Diseño web con WordPress + Elementor. Presentaciones corporativas. IA generativa para storyboards y animaciones.":"Graphic design and video production for digital campaigns (Google Ads, Meta Ads). Web design with WordPress and Elementor. Corporate presentations. Generative AI for storyboards and animation.","Diseño, fotografía y edición de piezas audiovisuales para redes y campañas. Cronogramas de contenido, métricas y presentaciones para clientes. IA generativa para animaciones y materiales.":"Design, photography and video editing for social media and campaigns. Content calendars, performance metrics and client presentations. Generative AI for animation and creative assets.","Diseño, fotografía y edición de piezas para redes. Cronograma y seguimiento analítico de la cuenta.":"Design, photography and content editing for social media. Content scheduling and account analytics.","Diseño, fotografía y edición de piezas audiovisuales para redes y campañas. Cronogramas de contenido y métricas.":"Design, photography and video editing for social media and campaigns. Content calendars and performance metrics.","Licenciatura en Cine y Televisión":"Bachelor’s Degree in Film and Television","Universidad Nacional de Córdoba":"National University of Córdoba","Tecnicatura en Diseño Gráfico Digital":"University Technical Degree in Digital Graphic Design","Motion Graphics y Edición de video":"Motion Graphics & Video Editing","Diseño UX/UI":"UX/UI Design","Desarrollo Web":"Web Development","Marketing Digital y Social Media":"Digital Marketing & Social Media","Destacado":"Featured","Ver recorrido":"Explore project","Prompt utilizado":"Prompt used","Diseño completo":"Full design","▶ Recorrer":"▶ Explore","❚❚ Pausar":"❚❚ Pause","Página completa, desplazable":"Full page, scrollable","Recorrido del proyecto":"Project walkthrough","Recorrido":"Walkthrough","Shirley Giuliano · Diseño, video y experiencia de usuario":"Shirley Giuliano · Design, video & user experience","Shirley Giuliano · Diseñadora multimedia":"Shirley Giuliano · Multimedia designer","Portafolio de Shirley Giuliano, diseñadora multimedia: diseño web y UX, social media, edición de video y presentaciones corporativas.":"Shirley Giuliano’s multimedia design portfolio: web and UX design, social media, video editing and corporate presentations."};
+  var language='es', textRecords=new WeakMap(), attributeRecords=new WeakMap();
+  var storageKey='shirley-portfolio-language';
+  try{if(localStorage.getItem(storageKey)==='en')language='en'}catch(e){}
+  function english(value){
+    var key=value.trim(), translated=translations[key];
+    if(translated===undefined){
+      translated=key
+        .replace(/^(\d+) proyectos$/, '$1 projects')
+        .replace(/^(\d+) piezas( · \d+ video)?$/,function(_,n,video){return n+' designs'+(video?video:'')})
+        .replace(/^Reproducir: /,'Play: ')
+        .replace(/^Ver el proyecto /,'View project ')
+        .replace(/^Ampliar pieza (\d+) de (\d+)$/,'Enlarge design $1 of $2')
+        .replace(/, pieza (\d+)$/,', design $1');
+      if(key.indexOf('Reproducir: ')===0)translated='Play: '+english(key.slice(12));
+    }
+    return value.slice(0,value.indexOf(key))+translated+value.slice(value.indexOf(key)+key.length);
+  }
+  function updateText(node){
+    var current=node.nodeValue;
+    if(!current.trim())return;
+    var record=textRecords.get(node);
+    if(!record||current!==record.last)record={source:current,last:current};
+    var next=language==='en'?english(record.source):record.source;
+    if(current!==next)node.nodeValue=next;
+    record.last=next;textRecords.set(node,record);
+  }
+  function updateElement(el){
+    if(el.closest('script,style,.language-switch'))return;
+    ['aria-label','alt','title'].forEach(function(name){updateAttribute(el,name)});
+    if(el.matches('meta[name="description"],meta[property="og:title"],meta[property="og:description"]'))updateAttribute(el,'content');
+  }
+  function updateAttribute(el,name){
+    if(!el.hasAttribute(name))return;
+    var records=attributeRecords.get(el)||{},current=el.getAttribute(name),record=records[name];
+    if(!record||current!==record.last)record={source:current,last:current};
+    var next=language==='en'?english(record.source):record.source;
+    if(next!==current)el.setAttribute(name,next);
+    record.last=next;records[name]=record;attributeRecords.set(el,records);
+  }
+  function translate(root){
+    if(root.nodeType===3){
+      if(root.parentElement&&!root.parentElement.closest('script,style,.language-switch'))updateText(root);
+      return;
+    }
+    if(root.nodeType!==1&&root.nodeType!==9)return;
+    if(root.nodeType===1)updateElement(root);
+    root.querySelectorAll('[aria-label],[alt],[title],meta[name="description"],meta[property="og:title"],meta[property="og:description"]').forEach(updateElement);
+    var walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),node;
+    while((node=walker.nextNode()))if(node.parentElement&&!node.parentElement.closest('script,style,.language-switch'))updateText(node);
+  }
+  var observer=new MutationObserver(function(changes){
+    observer.disconnect();
+    changes.forEach(function(change){
+      if(change.type==='characterData')translate(change.target);
+      else if(change.type==='attributes')updateElement(change.target);
+      else change.addedNodes.forEach(translate);
+    });
+    observe();
+  });
+  function observe(){observer.observe(document.documentElement,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['aria-label','alt','title','content']})}
+  function apply(){
+    observer.disconnect();
+    document.documentElement.lang=language;
+    document.querySelector('.language-switch').setAttribute('aria-label',language==='en'?'Language':'Idioma');
+    document.querySelectorAll('[data-language]').forEach(function(button){button.setAttribute('aria-pressed',String(button.dataset.language===language))});
+    translate(document);
+    observe();
+    // Let the existing canvas adapt if translated copy changes the hero height.
+    window.dispatchEvent(new Event('resize'));
+  }
+  document.querySelectorAll('[data-language]').forEach(function(button){
+    button.addEventListener('click',function(){
+      language=button.dataset.language;
+      try{localStorage.setItem(storageKey,language)}catch(e){}
+      apply();
+    });
+  });
+  apply();
+})();
+
 </script>
 </body>
 </html>
