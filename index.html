@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Shirley Giuliano · Diseño, video y experiencia de usuario</title>
-<meta name="description" content="Portafolio de Shirley Giuliano, diseñadora multimedia: diseño web y UX, social media, edición de video y presentaciones corporativas.">
+<title>Shirley Giuliano · Motion graphics, diseño gráfico y UX/UI</title>
+<meta name="description" content="Portafolio de Shirley Giuliano, diseñadora multimedia: motion graphics y video, diseño gráfico, UX/UI y web, y social media.">
 <meta name="theme-color" content="#E6E5EE">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Shirley Giuliano · Diseñadora multimedia">
-<meta property="og:description" content="Portafolio de Shirley Giuliano, diseñadora multimedia: diseño web y UX, social media, edición de video y presentaciones corporativas.">
+<meta property="og:description" content="Portafolio de Shirley Giuliano, diseñadora multimedia: motion graphics y video, diseño gráfico, UX/UI y web, y social media.">
 <meta property="og:url" content="https://portafolio-shirleygiuliano.vercel.app/">
 <meta property="og:image" content="https://portafolio-shirleygiuliano.vercel.app/media/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -95,14 +95,13 @@ h2 b{font-weight:700}
 .hero{position:relative;max-width:1240px;margin:0 auto;border-radius:36px;overflow:hidden;background:var(--hero-base);color:var(--hero-ink);isolation:isolate}
 .hero canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-2;display:block}
 .hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(14,8,40,.28),rgba(14,8,40,0) 34%,rgba(14,8,40,.34))}
-.hero-in{display:flex;flex-direction:column;padding:clamp(20px,3vw,36px) clamp(18px,3vw,36px) clamp(36px,5vw,64px)}
-.hero-top{display:flex;justify-content:space-between;gap:12px;opacity:.92}
-.hero-mid{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;padding-top:clamp(44px,8vw,104px)}
+.hero-in{display:flex;flex-direction:column;min-height:min(86svh,780px);text-align:center;padding:clamp(20px,3vw,36px) clamp(18px,3vw,36px) clamp(36px,5vw,64px)}
+.hero-mid{flex:1;display:flex;justify-content:center;align-items:center;padding-top:clamp(16px,2vw,28px)}
 .hero-mid>*{min-width:0}
-.hero-name{font-family:var(--f-body);font-size:clamp(1rem,1.4vw,1.2rem);font-weight:600;letter-spacing:-.01em;color:#FFC2DD;margin-bottom:14px}
-.hero-title{max-width:16ch;font-family:var(--f-display);font-weight:700;font-stretch:80%;font-size:clamp(3rem,7.4vw,6.6rem);line-height:.94;letter-spacing:-.03em;text-wrap:balance}
+.hero-name{font-family:var(--f-body);font-size:clamp(.78rem,3.9vw,1.2rem);font-weight:600;letter-spacing:-.01em;color:#FFC2DD;margin-bottom:14px;text-wrap:balance}
+.hero-title{font-family:var(--f-display);font-weight:700;font-stretch:80%;font-size:clamp(3rem,18vw,12.5rem);line-height:.9;letter-spacing:-.03em;text-wrap:balance}
 .tag{max-width:44ch;margin-top:clamp(18px,2.2vw,28px);font-size:clamp(1.05rem,1.5vw,1.3rem);line-height:1.45;font-weight:400;color:rgba(255,255,255,.86);text-wrap:pretty}
-.hero-cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.hero-cta{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:24px}
 
 /* áreas */
 .pn-top{display:flex;justify-content:space-between;gap:12px;margin-bottom:26px}
@@ -111,26 +110,18 @@ h2 b{font-weight:700}
 .pn-head p{max-width:34ch;color:var(--ink-2)}
 .ipill{display:inline-block;vertical-align:-.06em;width:1.75em;height:.82em;border-radius:999px;background:linear-gradient(100deg,#F2379B,#FF7A2F 55%,#6D4BFF);position:relative;overflow:hidden;margin-inline:.06em}
 .ipill::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.3) 0 4px,rgba(255,255,255,0) 4px 6px,rgba(0,0,0,.1) 6px 10px)}
-.areas-row{display:grid;grid-template-columns:190px minmax(0,1fr);gap:28px}
-.ctr{display:flex;flex-direction:column;justify-content:space-between;gap:22px}
-.num{display:flex;align-items:baseline;gap:6px;font-family:var(--f-display);font-weight:300;font-stretch:75%;font-size:clamp(4.2rem,8vw,6.4rem);line-height:.9;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
-.num span{font-size:1.4rem;font-weight:400;color:var(--ink-2);letter-spacing:0}
-.ctr .mono{color:var(--ink-2);display:block;margin-top:8px}
-.ctl{display:flex;gap:10px}
-.track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:6px}
-.track::-webkit-scrollbar{display:none}
-.acard{position:relative;flex:0 0 calc((100% - 18px)/2);min-width:0;min-height:440px;border-radius:30px;padding:22px;display:flex;flex-direction:column;justify-content:space-between;gap:24px;color:#fff;text-align:left;border:0;scroll-snap-align:start;background:linear-gradient(155deg,var(--a1),var(--a2));overflow:hidden;transition:transform .35s,box-shadow .35s}
+.agrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.apres{margin-top:22px;color:var(--ink-2);font-size:.95rem}
+.apres b{color:var(--ink);font-weight:600}
+.acard{position:relative;min-width:0;min-height:340px;border-radius:28px;padding:20px;display:flex;flex-direction:column;justify-content:space-between;gap:24px;color:#fff;text-align:left;border:0;background:linear-gradient(155deg,var(--a1),var(--a2));overflow:hidden;transition:transform .35s,box-shadow .35s}
 button.acard:hover,button.acard:focus-visible{transform:translateY(-6px);box-shadow:var(--shadow)}
 .acard>*{position:relative;z-index:1}
-.acard.dark{background:radial-gradient(120% 90% at 100% 0,#3B2A70,transparent 62%),#0F0D15}
-.a-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
-.a-tools{padding:6px 11px;border-radius:999px;background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.3);font-size:.66rem}
+.a-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.a-tools{display:block;margin-top:14px;font-size:.66rem;line-height:1.5}
 .a-go{flex:none;width:46px;height:46px;border-radius:50%;background:#fff;color:#14131A;display:grid;place-items:center;font-size:1.1rem;transition:transform .3s}
 button.acard:hover .a-go{transform:rotate(45deg)}
-.a-bot h3{font-family:var(--f-display);font-weight:700;font-stretch:78%;font-size:clamp(2.1rem,3.8vw,3.2rem);line-height:.92;letter-spacing:-.03em;margin-bottom:12px;text-wrap:balance}
-.a-bot p{font-size:.96rem;line-height:1.45;max-width:34ch}
-.a-count{display:inline-block;margin-top:14px;opacity:.9}
-.lock{padding:6px 11px;border-radius:999px;border:1px solid rgba(255,255,255,.35);font-size:.66rem}
+.a-name{display:block;font-family:var(--f-display);font-weight:700;font-stretch:78%;font-size:clamp(1.7rem,2.5vw,2.2rem);line-height:.96;letter-spacing:-.025em;margin-bottom:12px;text-wrap:balance}
+.a-desc{display:block;font-size:.94rem;line-height:1.42}
 
 /* trabajos */
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
@@ -188,24 +179,10 @@ dialog[open]{animation:pop .35s cubic-bezier(.2,.9,.3,1.1)}
 .prompt small{display:block;color:#A9A6B8;margin-bottom:8px;letter-spacing:.08em;text-transform:uppercase;font-size:.7rem}
 .case-links{display:flex;gap:10px;flex-wrap:wrap;padding:0 clamp(22px,3.4vw,40px) clamp(22px,3.4vw,36px);grid-column:2}
 
-/* social media en movimiento */
-.social{max-width:none;margin-inline:calc(-1 * max(16px,env(safe-area-inset-left,0px)));padding-block:84px 0;overflow-x:clip}
-.social .sec-head{max-width:1240px;margin-inline:auto;padding-inline:max(16px,env(safe-area-inset-left,0px))}
-.reel-box{overflow:hidden;padding:30px 0;transform:rotate(-2.2deg);margin-block:20px}
-.reel{display:flex;gap:18px;padding-right:18px;width:max-content;margin-bottom:18px;animation:slide 55s linear infinite}
-.reel.rev{animation-direction:reverse;animation-duration:65s}
-.reel-box:hover .reel{animation-play-state:paused}
-@keyframes slide{to{transform:translateX(-50%)}}
-.tile{flex:none;position:relative;width:250px;aspect-ratio:4/5;border-radius:26px;padding:0;border:0;overflow:hidden;background:var(--bgt);box-shadow:var(--shadow);transition:transform .35s;cursor:pointer}
-.tile:hover,.tile:focus-visible{transform:scale(1.05) rotate(1.2deg)}
-.tile .mono{position:absolute;left:12px;top:12px;padding:5px 10px;border-radius:999px;background:rgba(15,10,30,.58);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:#fff;font-size:.64rem}
-
 /* videos */
-.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}
 .vid{position:relative;aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#111;transition:transform .3s}
 .vid:hover{transform:translateY(-6px)}
 .vid.wide{aspect-ratio:16/9}
-.vgrid .vid.wide{grid-column:1/-1;width:min(100%,820px)}
 .vid-btn{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;background:#111 var(--poster) center/cover no-repeat;color:#fff;text-align:left;display:flex;flex-direction:column;justify-content:flex-end}
 .vid video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;z-index:2;background:#000}
 .vid .play{position:absolute;top:50%;left:50%;width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:50%;background:rgba(255,255,255,.92);color:#15141A;display:grid;place-items:center;z-index:1;font-size:1rem;padding-left:3px;transition:transform .3s}
@@ -252,8 +229,9 @@ dialog[open]{animation:pop .35s cubic-bezier(.2,.9,.3,1.1)}
 .edu li span{color:var(--ink-2)}
 
 /* contacto */
-.contact{position:relative;overflow:hidden;isolation:isolate;display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center}
-.contact::before{content:"";position:absolute;z-index:-1;width:520px;height:520px;left:-170px;top:-130px;background:var(--orange);clip-path:polygon(50% 0,58% 20%,78% 6%,76% 31%,98% 28%,84% 47%,100% 62%,77% 66%,86% 88%,63% 80%,56% 100%,46% 82%,28% 98%,26% 74%,3% 78%,16% 58%,0 42%,22% 38%,12% 17%,34% 24%)}
+#contacto{position:relative;overflow:hidden;isolation:isolate;background:#04122B}
+#ribs{position:absolute;inset:0;width:100%;height:100%;z-index:-1;display:block}
+.contact{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center}
 .contact h2{font-weight:800;font-stretch:78%;font-size:clamp(2.6rem,8vw,6rem);line-height:.9;letter-spacing:-.035em;transform:rotate(-3deg);background:var(--panel);display:inline-block;padding:.12em .3em;border-radius:22px;border:2px solid var(--ink);justify-self:start}
 .contact-list{display:grid;gap:12px}
 .cline{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 16px;border-radius:20px;background:var(--surface);border:1px solid var(--line)}
@@ -276,31 +254,59 @@ dialog[open]{animation:pop .35s cubic-bezier(.2,.9,.3,1.1)}
 .pj-foot .pj-go{margin-top:0}
 .pj-meta{color:var(--ink-2);font-size:.64rem}
 .feat{max-width:1240px;margin:18px auto 0;border-radius:36px;background:var(--panel);color:var(--ink);padding:clamp(22px,3.6vw,48px)}
-.feat-in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
-.feat-in>*{min-width:0}
-.feat .mono{font-size:.72rem;color:var(--ink-2)}
-.feat h2{font-size:clamp(3rem,8.4vw,6.6rem);line-height:.92;margin:14px 0 20px}
-.feat-p{font-size:clamp(1.05rem,1.8vw,1.3rem);line-height:1.45;max-width:36ch;margin-bottom:22px;color:var(--ink-2)}
-.feat-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
-.feat-tags span{padding:9px 16px;border-radius:999px;border:1px solid var(--line);font-weight:500;font-size:.9rem}
-.feat-cta{display:flex;gap:10px;flex-wrap:wrap}
+.fgrid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px}
+.fcard{display:flex;flex-direction:column;min-width:0;padding:0;text-align:left;border:1px solid var(--line);border-radius:28px;background:var(--surface);color:var(--ink);overflow:hidden;transition:transform .35s,box-shadow .35s}
+.fcard:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.fcard:hover .pj-go{color:var(--accent)}
+.fcard.big{grid-row:span 2}
+.fc-media{display:block;position:relative;aspect-ratio:16/8.4;overflow:hidden;background:var(--surface-2)}
+.fc-media img,.fc-media video{display:block;width:100%;height:100%;object-fit:cover}
+.fc-media.trio{flex:1;aspect-ratio:auto;min-height:420px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:20px;align-items:center;background:linear-gradient(150deg,#2A4BA3,#0E1738)}
+.trio>img,.trio .mid{height:auto;aspect-ratio:9/16;border-radius:16px;overflow:hidden}
+.trio .mid{display:block;transform:scale(1.06)}
+.trio .mid video{display:none}
+.fc-txt{display:block;padding:18px 20px 20px}
+.fc-t{display:block;font-family:var(--f-display);font-weight:700;font-stretch:82%;font-size:1.7rem;line-height:1.05;letter-spacing:-.02em;margin:8px 0 6px}
+.big .fc-t{font-size:clamp(2rem,3.6vw,2.9rem)}
+.fc-p{display:block;color:var(--ink-2);font-size:.96rem;line-height:1.45;max-width:52ch}
 .btn-line{background:transparent;border-color:var(--ink);color:var(--ink)}
 .btn-line:hover{background:var(--ink);color:var(--bg)}
-.feat-map{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.ftile{min-width:0;padding:18px;border-radius:28px;display:flex;flex-direction:column;justify-content:space-between;gap:26px;min-height:150px;color:#fff;background:linear-gradient(155deg,var(--a1),var(--a2))}
-.ftile>*{position:relative;z-index:1}
-.ftile b{overflow-wrap:anywhere;display:block;font-family:var(--f-display);font-weight:700;font-stretch:80%;font-size:1.6rem;line-height:1;letter-spacing:-.02em}
-.ftile span{font-size:.88rem;line-height:1.35;opacity:.95}
-.ftile:nth-child(1){--a1:#6D4BFF;--a2:#D6207F}
-.ftile:nth-child(2){--a1:#D63A06;--a2:#D6207F}
-.ftile:nth-child(3){--a1:#D6207F;--a2:#4A1FB8}
-.ftile:nth-child(4){--a1:#1637B8;--a2:#6D4BFF}
-.ftile:nth-child(5){background:radial-gradient(120% 90% at 100% 0,#3B2A70,transparent 62%),#0F0D15}
-.ftile:nth-child(6){--a1:#0B7F7B;--a2:#1637B8}
-.ftile:nth-child(even){transform:translateY(14px)}
+.more{display:flex;justify-content:center;margin-top:30px}
+.more[hidden]{display:none}
+
+/* especialidades y video de la portada */
+.hero-roles{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-top:clamp(18px,2.2vw,28px)}
+.hero-roles li{padding:8px 15px;border-radius:999px;background:rgba(14,8,40,.42);border:1px solid rgba(255,255,255,.34);font-weight:600;font-size:clamp(.95rem,1.3vw,1.1rem)}
+.hero-roles+.tag{margin:18px auto 0}
+
+/* botón flotante de contacto */
+.fab{position:fixed;right:max(20px,env(safe-area-inset-right,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 20px);z-index:25;box-shadow:0 14px 30px -10px rgba(20,10,40,.55);opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .25s,transform .25s,visibility .25s}
+.fab.on{opacity:1;visibility:visible;transform:none}
+@media (min-width:721px){.fab{display:none}}
+
+.contact-l{padding:18px 14px 6px}
+.contact-l h2{width:min-content}
+.panel,.feat{scroll-margin-top:84px}
+#experiencia{scroll-margin-top:20px}
+
+/* etiquetas de herramientas */
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.tg{display:inline-flex;align-items:center;gap:6px;padding:4px 10px 4px 9px;border-radius:999px;border:1px solid var(--line);background:var(--surface-2);color:var(--ink);font-size:.78rem;font-weight:500;line-height:1.35;white-space:nowrap}
+.tg::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--tc)}
+.fc-txt .pj-go{display:flex}
+.ficha .tags{margin-top:4px}
+.detail .tags{margin:0 0 18px}
+
+/* ficha del caso */
+.ficha{margin:0;display:flex;flex-wrap:wrap;gap:16px 44px;padding:20px clamp(22px,4vw,40px);border-bottom:1px solid var(--line)}
+.ficha>div{max-width:52ch}
+.ficha dt{color:var(--ink-2);font-size:.68rem;margin-bottom:4px}
+.ficha dd{margin:0;font-weight:500}
+.contact-l p{margin-top:26px;max-width:40ch;font-weight:500;font-size:1.05rem;background:var(--panel);border-radius:16px;padding:12px 16px}
 
 /* galería y ampliación */
 .gal{columns:3 150px;column-gap:12px;margin-top:16px}
+.gal.one{columns:1}
 .gi{display:block;width:100%;break-inside:avoid;margin:0 0 12px;padding:0;border:0;border-radius:18px;overflow:hidden;background:var(--surface-2);cursor:zoom-in}
 .gi img{display:block;width:100%;height:auto;transition:transform .4s}
 .gi:hover img{transform:scale(1.04)}
@@ -322,7 +328,8 @@ dialog#lb[open]{display:flex;flex-direction:column;align-items:center;gap:12px}
 .bview img{display:block;width:100%;height:auto}
 
 @media (max-width:980px){
-  .feat-in{grid-template-columns:1fr}
+  .agrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .acard{min-height:260px}
   .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .about,.cv,.contact{grid-template-columns:1fr}
   .photo{max-width:420px}
@@ -333,23 +340,27 @@ dialog#lb[open]{display:flex;flex-direction:column;align-items:center;gap:12px}
   .case-links{grid-column:1}
 }
 @media (max-width:720px){
-  .ftile{padding:14px;min-height:118px;gap:18px}
-  .ftile b{font-size:1.12rem}
-  .ftile span{font-size:.82rem}
+  .fgrid{grid-template-columns:minmax(0,1fr)}
+  .fc-media.trio{min-height:0;padding:16px;gap:8px}
+  .trio .mid img{display:none}
+  .trio .mid video{display:block}
+  .feat{border-radius:28px}
+  .agrid{gap:10px}
+  .acard{min-height:176px;padding:14px;border-radius:22px;gap:16px}
+  .a-name{font-size:1.45rem;margin:0}
+  .a-desc,.a-tools{display:none}
+  .a-go{width:36px;height:36px;font-size:.95rem}
+  .pj-cover{aspect-ratio:4/3}
+  .cline strong{font-size:.92rem;letter-spacing:-.01em}
+  .cline{gap:8px;padding:14px}
+  .cline:has(.cv-links) strong{flex-basis:100%}
   .links{display:none}
   .nav{padding:7px 7px 7px 18px}
   .nav::after{content:"";display:none}
   .hero,.panel{border-radius:28px}
-  .hero-mid{flex-direction:column;align-items:stretch;padding-top:44px}
-  .areas-row{grid-template-columns:1fr}
-  .ctr{flex-direction:row;align-items:center}
-  .num{font-size:3.6rem}
-  .ctr .mono{display:none}
-  .acard{flex-basis:86%;min-height:400px}
   .grid{grid-template-columns:1fr}
-  .sec,.social{padding-block:64px 0}
+  .sec{padding-block:64px 0}
   .job{grid-template-columns:1fr;gap:4px}
-  .tile{width:190px}
   .bgroup{grid-template-columns:1fr;gap:8px}
   .bub{width:84px;height:84px;font-size:.7rem}
   .cline .mono{width:100%}
@@ -359,7 +370,6 @@ dialog#lb[open]{display:flex;flex-direction:column;align-items:center;gap:12px}
   .scrollgo{display:none}
   html{scroll-behavior:auto}
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
-  .reel{animation:none!important}
 }
 
 /* Language selector: shares the floating navigation's typography and palette. */
@@ -382,8 +392,10 @@ dialog#lb[open]{display:flex;flex-direction:column;align-items:center;gap:12px}
 }
 /* con una ventana abierta, la página de atrás no se mueve */
 html:has(dialog[open]){overflow:hidden}
-.cv-btn{margin-top:24px}
-@media(max-width:860px){.links a{padding-inline:9px}}
+.cv-btn{margin-top:24px;display:flex;flex-wrap:wrap;gap:10px}
+.cv-links{display:flex;gap:8px}
+.links a{white-space:nowrap}
+@media(min-width:721px) and (max-width:860px){.links{gap:0}.links a{padding-inline:7px;font-size:.86rem}.nav-actions{gap:6px}.nav-actions>.btn{padding:11px 16px;font-size:.88rem}}
 @media(max-width:400px){
 .nav{padding-left:12px;gap:6px}.brand{font-size:.89rem}
 .nav-actions{gap:5px}.nav-actions>.btn{padding:11px 12px;font-size:.82rem}
@@ -408,6 +420,7 @@ html:has(dialog[open]){overflow:hidden}
     <a href="#areas">Lo que hago</a>
     <a href="#trabajos">Trabajos</a>
     <a href="#sobre-mi">Sobre mí</a>
+    <a href="#experiencia">Experiencia</a>
     <a class="links-cta" href="#contacto">Contacto</a>
   </nav>
   <div class="nav-actions">
@@ -423,12 +436,12 @@ html:has(dialog[open]){overflow:hidden}
 <section class="hero" id="inicio" aria-label="Presentación">
   <canvas id="glass" aria-hidden="true"></canvas>
   <div class="hero-in">
-    <div class="hero-top mono"><span>Diseñadora multimedia</span><span>Portafolio 2026</span></div>
     <div class="hero-mid">
       <div>
-        <h1 class="hero-name">Shirley Giuliano</h1>
-        <p class="hero-title">Diseño que se ve, se mira y se usa.</p>
-        <p class="tag">Diseño, video, presentaciones corporativas y experiencia de usuario para marcas que quieren sentirse únicas.</p>
+        <h1 class="hero-name">Shirley Giuliano - Diseñadora multimedia</h1>
+        <p class="hero-title">PORTAFOLIO</p>
+        <ul class="hero-roles" aria-label="Especialidades"><li>Motion graphics</li><li>Diseño gráfico</li><li>UX/UI y web</li></ul>
+        <p class="tag">Videos animados, identidades de marca, piezas editoriales y sitios web para empresas y agencias.</p>
         <div class="hero-cta">
           <a class="btn btn-white" href="#trabajos">Ver trabajos ↗</a>
           <a class="btn btn-wghost" href="#sobre-mi">Quién soy</a>
@@ -442,66 +455,40 @@ html:has(dialog[open]){overflow:hidden}
   <div class="pn-top mono eyebrow"><span>Áreas</span><span>Lo que hago</span></div>
   <div class="pn-head">
     <h2>Lo que hago, <i class="ipill" aria-hidden="true"></i> de la idea a la pieza final.</h2>
-    <p>Elegí un área y te llevo a sus trabajos. Deslizá para ver las demás.</p>
   </div>
-  <div class="areas-row">
-    <div class="ctr">
-      <div><div class="num"><b id="cur">01</b><span id="tot">/4</span></div><span class="mono">Áreas</span></div>
-      <div class="ctl"><button class="rbtn" id="prev" type="button" aria-label="Área anterior">←</button><button class="rbtn next" id="next" type="button" aria-label="Área siguiente">→</button></div>
-    </div>
-    <div class="track" id="track"></div>
-  </div>
+  <div class="agrid" id="agrid"></div>
+  <p class="apres"><b>Presentaciones corporativas.</b> <span>Diseño de presentaciones en PowerPoint con recursos gráficos propios. Por confidencialidad con los clientes, estos trabajos no se publican.</span></p>
 </section>
 
-<section class="feat" id="destacado" aria-label="Proyecto destacado">
-  <div class="feat-in">
-    <div>
-      <p class="mono">Proyecto destacado · Diseño web</p>
-      <h2>Pampa <b>Studio</b></h2>
-      <p class="feat-p">Sitio web de un estudio de Pilates en Barcelona. Reservas, packs de clases, tienda y reseñas en un recorrido simple.</p>
-      <div class="feat-tags"><span>WordPress</span><span>Elementor</span><span>Barcelona</span></div>
-      <div class="feat-cta">
-        <a class="btn btn-accent" href="https://pampastudiobcn.com/" target="_blank" rel="noopener">Visitar el sitio ↗</a>
-        <button class="btn btn-line" type="button" data-case="pampa">Ver el recorrido</button>
-      </div>
-    </div>
-    <div class="feat-map">
-      <div class="fluted ftile"><b>Experiencias</b><span>Pilates, nutrición, osteopatía y masaje terapéutico</span></div>
-      <div class="fluted ftile"><b>Reservas</b><span>Online, desde la web y desde la app</span></div>
-      <div class="fluted ftile"><b>Packs</b><span>Mini, Medium y Full</span></div>
-      <div class="fluted ftile"><b>Tienda</b><span>Merchandising de la marca</span></div>
-      <div class="fluted ftile"><b>Reseñas</b><span>Opiniones de clientes en Google</span></div>
-      <div class="fluted ftile"><b>Comunidad</b><span>Clases reducidas y cercanas</span></div>
-    </div>
+<section class="feat" id="destacado" aria-label="Proyectos destacados">
+  <div class="pn-head"><h2>Proyectos <b>destacados</b></h2></div>
+  <div class="fgrid">
+    <button class="fcard big" type="button" data-case="ecogas">
+      <span class="fc-media trio"><img src="media/p/ecogas-gasista.jpg" alt="" loading="lazy"><span class="mid"><img src="media/p/ecogas-arboles.jpg" alt="" loading="lazy"><video data-auto="media/v/ecogas-arboles.mp4" poster="media/p/ecogas-arboles.jpg" muted loop playsinline preload="none"></video></span><img src="media/p/ecogas-app.jpg" alt="" loading="lazy"></span>
+      <span class="fc-txt"><span class="mono">Motion graphics · Video</span><b class="fc-t">Ecogas</b><span class="fc-p">Cuatro videos con motion graphics en After Effects, que integran recursos generados con IA y video de archivo.</span><span class="pj-go">Ver recorrido <span aria-hidden="true">↗</span></span></span>
+    </button>
+    <button class="fcard " type="button" data-case="bandanorte">
+      <span class="fc-media"><img src="media/i/bandanorte-1.webp" alt="" loading="lazy"></span>
+      <span class="fc-txt"><span class="mono">Identidad · Manual de marca</span><b class="fc-t">Club Banda Norte</b><span class="fc-p">Rediseño de la identidad de un club de fútbol y sus disciplinas, con su manual de marca.</span><span class="pj-go">Ver recorrido <span aria-hidden="true">↗</span></span></span>
+    </button>
+    <button class="fcard " type="button" data-case="pampa">
+      <span class="fc-media"><img src="media/i/pampa.webp" alt="" loading="lazy" style="object-position:45% 35%"></span>
+      <span class="fc-txt"><span class="mono">Diseño web · WordPress</span><b class="fc-t">Pampa Studio</b><span class="fc-p">Sitio con reservas y tienda, diseñado en Figma y desarrollado en WordPress con Elementor.</span><span class="pj-go">Ver recorrido <span aria-hidden="true">↗</span></span></span>
+    </button>
   </div>
 </section>
 
 <section class="sec" id="trabajos">
   <div class="sec-head">
     <div><p class="eyebrow mono" style="margin-bottom:12px">Trabajos</p><h2>Cada proyecto, <b>con su recorrido</b></h2></div>
-    <p class="side">Abrí un proyecto para ver cómo se pensó: del problema al resultado.</p>
+    <p class="side">Filtrá por área o abrí un proyecto para ver las piezas completas.</p>
   </div>
   <div class="chips" id="chips" role="group" aria-label="Filtrar por área"></div>
   <div class="grid" id="grid"></div>
+  <div class="more"><button class="btn btn-line" id="more" type="button"></button></div>
 </section>
 
-<section class="social" id="social">
-  <div class="sec-head">
-    <div><p class="eyebrow mono" style="margin-bottom:12px">Social media</p><h2>Piezas <b>varias</b></h2></div>
-    <p class="side">Planificación y diseño para Instagram. Pasá el mouse para frenar la cinta.</p>
-  </div>
-  <div class="reel-box"><div class="reel" id="reelA"></div><div class="reel rev" id="reelB"></div></div>
-</section>
-
-<section class="panel black" id="videos" style="margin-top:84px">
-  <div class="sec-head">
-    <div><p class="eyebrow mono" style="margin-bottom:12px">Ediciones</p><h2>Video para redes, <b>YouTube y publicidad</b></h2></div>
-    <p class="side">Cada edición nace de reuniones con el cliente para definir objetivos y lineamientos de marca.</p>
-  </div>
-  <div class="vgrid" id="vgrid"></div>
-</section>
-
-<section class="panel" id="sobre-mi" style="margin-top:18px">
+<section class="panel" id="sobre-mi" style="margin-top:84px">
   <div class="about">
     <div class="photo">
       <img src="media/i/shirley.jpg" alt="Shirley Giuliano" width="900" height="1125">
@@ -512,7 +499,7 @@ html:has(dialog[open]){overflow:hidden}
       <h2>Entre el diseño, el video y <b>la experiencia de usuario</b></h2>
       <p class="big">Soy diseñadora multimedia. Me formé en la Lic. de Cine y Televisión en la UNC y, desde el diseño gráfico, en la Tecnicatura en Diseño Gráfico Digital de la UTN. Integro las dos formaciones para cruzar conocimiento. </p>
       <p class="sm">Uso inteligencia artificial para probar ideas más rápido y siempre con un proceso detrás: brief, research, prototipo y resultado. Me gusta el trabajo en equipos que mezclan perfiles.</p>
-      <div class="cv-btn"><a class="btn btn-accent" href="media/cv-shirley-giuliano.pdf" target="_blank" rel="noopener" download="CV-Shirley-Giuliano.pdf">Descargar CV (PDF) <span aria-hidden="true">↓</span></a></div>
+      <div class="cv-btn"><a class="btn btn-accent" href="media/cv-shirley-giuliano.pdf" target="_blank" rel="noopener" download="CV-Shirley-Giuliano-ES.pdf">CV en español <span aria-hidden="true">↓</span></a><a class="btn btn-line" href="media/cv-shirley-giuliano-en.pdf" target="_blank" rel="noopener" download="CV-Shirley-Giuliano-EN.pdf">CV en inglés <span aria-hidden="true">↓</span></a></div>
     </div>
   </div>
   <div class="tools">
@@ -521,7 +508,7 @@ html:has(dialog[open]){overflow:hidden}
   </div>
 </section>
 
-<section class="sec" style="padding-top:64px">
+<section class="sec" id="experiencia" style="padding-top:64px">
   <div class="cv">
     <div><h3>Experiencia</h3><div class="jobs" id="jobs"></div></div>
     <div><h3>Formación</h3><ul class="edu" id="edu"></ul></div>
@@ -529,13 +516,15 @@ html:has(dialog[open]){overflow:hidden}
 </section>
 
 <section class="panel" id="contacto" style="margin-top:18px">
+  <canvas id="ribs" aria-hidden="true"></canvas>
   <div class="contact">
-    <h2>Trabajemos juntos</h2>
+    <div class="contact-l"><h2>Trabajemos juntos</h2>
+      <p>¿Buscás sumar diseño multimedia a tu equipo o tenés un proyecto en mente? Escribime.</p></div>
     <div class="contact-list">
       <div class="cline"><span class="mono">Mail</span><strong id="mail">shirdgg@gmail.com</strong><button class="mini" id="copy" type="button">Copiar</button></div>
-      <div class="cline"><span class="mono">WhatsApp</span><strong>3704-559188</strong><a class="mini" href="https://wa.me/5493704559188" target="_blank" rel="noopener">Escribir ↗</a></div>
+      <div class="cline"><span class="mono">WhatsApp</span><strong>+54 9 3704 55-9188</strong><a class="mini" href="https://wa.me/5493704559188" target="_blank" rel="noopener">Escribir ↗</a></div>
       <div class="cline"><span class="mono">LinkedIn</span><strong>Shirleygiuliano</strong><a class="mini" href="https://www.linkedin.com/in/shirleygiuliano/" target="_blank" rel="noopener">Abrir ↗</a></div>
-      <div class="cline"><span class="mono">CV</span><strong>Currículum en PDF</strong><a class="mini" href="media/cv-shirley-giuliano.pdf" target="_blank" rel="noopener" download="CV-Shirley-Giuliano.pdf">Descargar ↓</a></div>
+      <div class="cline"><span class="mono">CV</span><strong>Currículum en PDF</strong><span class="cv-links"><a class="mini" href="media/cv-shirley-giuliano.pdf" target="_blank" rel="noopener" download="CV-Shirley-Giuliano-ES.pdf" aria-label="Descargar CV en español">Español ↓</a><a class="mini" href="media/cv-shirley-giuliano-en.pdf" target="_blank" rel="noopener" download="CV-Shirley-Giuliano-EN.pdf" aria-label="Descargar CV en inglés">Inglés ↓</a></span></div>
     </div>
   </div>
 </section>
@@ -545,18 +534,23 @@ html:has(dialog[open]){overflow:hidden}
   <div class="fwm" aria-hidden="true"><svg viewBox="0 0 1000 135"><text x="0" y="112" font-size="140" textLength="1000" lengthAdjust="spacingAndGlyphs">Shirley Giuliano</text></svg></div>
 </footer>
 
+<a class="btn btn-accent fab" id="fab" href="#contacto">Contactame</a>
+
 <dialog id="case" aria-labelledby="case-title"></dialog>
 <dialog id="lb" aria-label="Imagen ampliada"><img id="lbimg" alt=""><div class="lb-bar"><button class="lb-prev" type="button" aria-label="Anterior">←</button><span class="mono" id="lbcount"></span><button class="lb-next" type="button" aria-label="Siguiente">→</button><button class="lb-x" type="button" aria-label="Cerrar">✕</button></div></dialog>
 
 <script>
 /* ---------- DATOS (editá acá: textos, links y videos) ---------- */
 var AREAS=[
- {k:'ux',name:'Diseño UX y web',desc:'Apps, flujos y landing pages pensados desde la experiencia de usuario: brief, research, wireframes y diseño final.',tools:'Figma · WordPress · Elementor',a1:'#6D4BFF',a2:'#D6207F'},
- {k:'social',name:'Social media',desc:'Planificación y diseño de piezas para Instagram, con fotografía de producto y apoyo de IA para anticipar el resultado.',tools:'Photoshop · Illustrator · Gemini',a1:'#D63A06',a2:'#D6207F'},
- {k:'edicion',name:'Edición de video',desc:'Videos para redes, YouTube y publicidad, con material propio, del cliente o de archivo.',tools:'After Effects · Premiere · CapCut',a1:'#D6207F',a2:'#4A1FB8'},
- {k:'pres',name:'Presentaciones corporativas',desc:'Presentaciones en PowerPoint con jerarquía clara y recursos gráficos propios. Por confidencialidad de los clientes, no se muestran públicamente.',tools:'PowerPoint',locked:true}
+ {k:'edicion',name:'Motion graphics y video',desc:'Animación de textos y gráficos, y edición de video para redes, YouTube y publicidad.',tools:'After Effects · Premiere · CapCut',a1:'#D6207F',a2:'#4A1FB8'},
+ {k:'grafico',name:'Diseño gráfico',desc:'Identidad y manuales de marca, revistas y papelería.',tools:'Illustrator · InDesign · Photoshop',a1:'#0B7F7B',a2:'#1637B8'},
+ {k:'ux',name:'UX/UI y web',desc:'Sitios y landing pages con la información ordenada para que cada visita encuentre lo que busca.',tools:'Figma · WordPress · Elementor',a1:'#6D4BFF',a2:'#D6207F'},
+ {k:'social',name:'Social media',desc:'Planificación y diseño de piezas para Instagram y anuncios.',tools:'Photoshop · Illustrator · Gemini',a1:'#D63A06',a2:'#D6207F'}
 ];
-var FILTERS=[['all','Todos'],['ux','UX/UI y web'],['social','Social media'],['edicion','Edición de video']];
+var FILTERS=[['all','Todos'],['edicion','Motion graphics y video'],['grafico','Diseño gráfico'],['ux','UX/UI y web'],['social','Social media']];
+/* Orden en que aparecen los trabajos. En "Todos" se ven primero los primeros FIRST. */
+var ORDER=['ecogas','bandanorte','pampa','wepsys','botanica','regam','ismc','rodi','politics','wooden','envairo','avis','grandiet','globaltech','recetas','mas-videos'];
+var FIRST=9;
 
 var PAMPA_URL='https://pampastudiobcn.com/';
 var M='media/';
@@ -564,10 +558,11 @@ var M='media/';
 /* Videos: id, título, duración en segundos, y 1 si es horizontal. Los archivos están en media/v y media/p */
 var V=[
  ['envairo','Envairo',17],
- ['wepsys','Wepsys LATAM · Presentación',40],['wooden-1','Wooden · Video de marca',15],
+ ['wepsys','Wepsys LATAM · Presentación',40],['wepsys-2','Wepsys LATAM · Reel',19],['wooden-1','Wooden · Video de marca',15],
  ['grandiet-1','Grandiet 1',14],['grandiet-2','Grandiet 2',27],['grandiet-3','Grandiet 3',8],
  ['ismc-1','ISMC',28],['ismc-2','ISMC 2',17],
  ['villa-maria','Villa María Conecta',24],['messi','Messi despedida',14],['objetivos','Objetivos semanales',11],['trama','Ecommerce Trama',49],
+ ['ecogas-gasista','Ecogas · Gasista matriculado',32],['ecogas-app','Ecogas · ¿Te piden instalar una app?',20],['ecogas-arboles','Ecogas · 2.000 árboles',20],
  ['ecogas','Ecogas · Presentación corporativa',26,1]
 ];
 var VIDEOS={};
@@ -577,80 +572,100 @@ V.forEach(function(v){VIDEOS[v[0]]={id:v[0],t:v[1],dur:v[2],wide:!!v[3],src:M+'v
 var DIMS={env:[800,1043],glt:[800,1000],rodi:[800,1000],'rodi-4':[800,1422],'rodi-5':[800,1422],wep:[800,1000],woo:[800,1000],'woo-3':[800,800]};
 function G(k,ns){return ns.map(function(n){var id=k+'-'+n,d=DIMS[id]||DIMS[k];return {src:M+'i/'+id+'.webp',w:d[0],h:d[1]}})}
 
+/* Ficha de cada caso (opcional): goal = objetivo, role = qué hice, tools = herramientas. Si falta alguno, no se muestra. */
 var PROJECTS=[
- {id:'pampa',star:true,areas:['ux'],kicker:'Diseño web · WordPress',cover:'Pampa Studio',title:'Pampa Studio',c:['#43553D','#2F3D2B','#1E281C'],img:M+'i/pampa.webp',pos:'45% 35%',
-  blurb:'Sitio web de un estudio de Pilates en Barcelona: reservas, packs, tienda y reseñas.',
-  summary:'Sitio web de Pampa Studio, un estudio de Pilates en Barcelona con clases reducidas, instructores profesionales y una comunidad cercana.',
+ {id:'pampa',role:'Reuniones con el cliente, diseño en Figma, maquetación y publicación.',tools:'Figma · WordPress · Elementor',star:true,areas:['ux'],kicker:'Diseño web · WordPress',cover:'Pampa Studio',title:'Pampa Studio',c:['#43553D','#2F3D2B','#1E281C'],img:M+'i/pampa.webp',pos:'45% 35%',
+  blurb:'Sitio con reservas y tienda, diseñado en Figma y desarrollado en WordPress con Elementor.',
+  summary:'Sitio web para un estudio de Pilates en Barcelona. Se diseñó en Figma, a partir de reuniones con el cliente, y se maquetó y publicó en WordPress con Elementor.',
   steps:[
    {t:'El sitio',p:'Presenta el estudio y sus experiencias (Pilates Reformer y Tower, nutrición, osteopatía y masaje terapéutico) y lleva a cada visitante a reservar. Recorré la página de arriba hacia abajo.',shot:{src:M+'s/pampa.webp',alt:'Página completa del sitio de Pampa Studio',w:960,h:5996}},
    {t:'Qué puede hacer el visitante',p:'El recorrido del sitio resuelve lo que más se busca en un estudio:',list:['Reservar clases online','Comprar packs de clases: Mini, Medium y Full','Comprar merchandising de la marca en la tienda','Leer reseñas de clientes en Google','Descargar la app para reservar y anotarse en la lista de espera']},
-   {t:'Herramientas',p:'Construido en WordPress con Elementor.',chips:['WordPress','Elementor']}],
+   {t:'Proceso',p:'De la primera reunión al sitio publicado.',list:['Reuniones con el cliente','Diseño completo en Figma','Maquetación en WordPress con Elementor','Publicación del sitio']}],
   links:[{l:'Visitar el sitio ↗',u:PAMPA_URL}]},
- {id:'regam',areas:['ux'],kicker:'Diseño web · Landing',cover:'REGAM',title:'REGAM · Landing page',c:['#E10B1F','#7A0612','#17161C'],img:M+'s/regam-cover.webp',pos:'50% 0%',meta:'Página completa',
-  blurb:'Landing para una desarrolladora inmobiliaria de Córdoba: proyectos, inversión y trayectoria.',
-  summary:'Landing page para REGAM, empresa argentina con más de 50 años de trayectoria en construcción y desarrollo inmobiliario, nacida en Córdoba.',
+ {id:'regam',role:'Reuniones con el cliente, diseño en Figma y trabajo en conjunto con el programador.',tools:'Figma',areas:['ux'],kicker:'Diseño web · Landing',cover:'REGAM',title:'REGAM · Landing page',c:['#E10B1F','#7A0612','#17161C'],img:M+'s/regam-cover.webp',pos:'50% 0%',meta:'Página completa',
+  blurb:'Landing para una desarrolladora inmobiliaria, diseñada en Figma y desarrollada junto a un programador.',
+  summary:'Landing page para REGAM, empresa de construcción y desarrollo inmobiliario de Córdoba con más de 50 años de trayectoria. El diseño se hizo en Figma y se entregó con sus especificaciones para el desarrollo.',
   steps:[
    {t:'La página completa',p:'Recorré el diseño de arriba hacia abajo.',shot:{src:M+'s/regam.webp',alt:'Diseño completo de la landing de REGAM',w:960,h:5066}},
+   {t:'Proceso',p:'Del encuentro con el cliente a la entrega para desarrollo.',list:['Reuniones con el cliente','Diseño de la página en Figma','Especificaciones de diseño para el programador','Trabajo en conjunto durante el desarrollo']},
    {t:'Estructura',p:'La página ordena el mensaje de la empresa en bloques claros.',list:['Portada con la propuesta de valor: “Somos desarrollo”','Emprendimientos en curso, en carrusel','Invertí con REGAM: el proceso en seis etapas, de la demanda a la operación','Trayectoria, historia y cifras','Formulario de contacto']}],links:[]},
- {id:'politics',areas:['ux'],kicker:'Diseño web · Landing',cover:'Politics',title:'Politics · Landing page',c:['#13304D','#0C1E33','#B79A5A'],img:M+'s/politics-cover.webp',pos:'50% 0%',meta:'Página completa',
-  blurb:'Landing para una consultora de comunicación y marketing político con sedes en tres países.',
-  summary:'Landing page para POLITICS, compañía de comunicación y marketing político con casa central en Córdoba y sedes en Santo Domingo y Miami.',
+ {id:'politics',role:'Reuniones con el cliente, diseño en Figma y trabajo en conjunto con el programador.',tools:'Figma',areas:['ux'],kicker:'Diseño web · Landing',cover:'Politics',title:'Politics · Landing page',c:['#13304D','#0C1E33','#B79A5A'],img:M+'s/politics-cover.webp',pos:'50% 0%',meta:'Página completa',
+  blurb:'Landing para una consultora de comunicación política, diseñada en Figma y desarrollada junto a un programador.',
+  summary:'Landing page para POLITICS, compañía de comunicación y marketing político con sedes en Córdoba, Santo Domingo y Miami. El diseño se hizo en Figma y se entregó con sus especificaciones para el desarrollo.',
   steps:[
    {t:'La página completa',p:'Recorré el diseño de arriba hacia abajo.',shot:{src:M+'s/politics.webp',alt:'Diseño completo de la landing de Politics',w:960,h:4738}},
+   {t:'Proceso',p:'Del encuentro con el cliente a la entrega para desarrollo.',list:['Reuniones con el cliente','Diseño de la página en Figma','Especificaciones de diseño para el programador','Trabajo en conjunto durante el desarrollo']},
    {t:'Estructura',p:'Una página sobria, con tipografía editorial y un acento dorado.',list:['Portada: estrategia, comunicación y datos para construir liderazgo político','Capacidades y servicios','Politics insights: análisis y reflexión','Partners y mapa de sedes','Formulario de contacto']}],links:[]},
- {id:'envairo',areas:['social','edicion'],kicker:'Social media · Video',cover:'Envairo',title:'Envairo',c:['#1F9D55','#0E6B3A','#0B2E1D'],img:M+'i/env-2.webp',pos:'50% 20%',meta:'3 piezas · 1 video',
-  blurb:'Anuncios y un video para una empresa de gestión y transporte de residuos.',
-  summary:'Envairo es una empresa de gestión y transporte de residuos para empresas, con servicio en CABA y AMBA y en Neuquén y Río Negro.',
+ {id:'envairo',role:'Diseño de los anuncios, y edición y animación del video.',tools:'Illustrator · Figma · After Effects',areas:['social','edicion'],kicker:'Social media · Video',cover:'Envairo',title:'Envairo',c:['#1F9D55','#0E6B3A','#0B2E1D'],img:M+'i/env-2.webp',pos:'50% 20%',meta:'3 piezas · 1 video',
+  blurb:'Anuncios y video para una empresa de gestión y transporte de residuos, a partir de imágenes de archivo.',
+  summary:'Piezas gráficas y audiovisuales para Envairo, empresa de gestión y transporte de residuos. Las herramientas se eligen según la complejidad de cada pieza.',
   steps:[
-   {t:'Las piezas',p:'Tres anuncios verticales con un mensaje claro y un llamado a la acción en cada uno.',gallery:G('env',[1,2,3])},
-   {t:'El video',p:'Video vertical para redes.',videos:['envairo']}],links:[]},
- {id:'globaltech',areas:['social'],kicker:'Social media',cover:'Globaltech',title:'Globaltech',c:['#1637B8','#0B1B4D','#15141A'],img:M+'i/glt-1.webp',pos:'50% 25%',meta:'4 piezas',
-  blurb:'Posts para el Instagram de una marca de tecnología que vende online a todo el país.',
-  summary:'Globaltech es una marca comercial que vende productos de tecnología por internet y para todo el país. Acá hay algunos de los posts realizados para su Instagram.',
-  steps:[{t:'La marca',p:'Industria comercial. Tecnología con venta online y alcance nacional.'},{t:'Las piezas',p:'Posts para Instagram con planificación y diseño: consejos de uso y productos destacados.',gallery:G('glt',[1,2,3,4])}],links:[]},
- {id:'rodi',areas:['social'],kicker:'Social media',cover:'Tienda Rodi',title:'Tienda Rodi',c:['#C08457','#7A4A2B','#2B1B12'],img:M+'i/rodi-2.webp',pos:'50% 30%',meta:'5 piezas',
-  blurb:'Restyling de redes para una marca de marroquinería, con la fotografía de producto al frente.',
-  summary:'Tienda Rodi vende productos de marroquinería en la provincia de Córdoba. Se trabajó el restyling de sus redes sociales, priorizando la fotografía de producto y un estilo más cuidado.',
+   {t:'Las piezas',p:'Anuncios verticales diseñados en Illustrator y Figma.',gallery:G('env',[1,2,3])},
+   {t:'El video',p:'Video realizado con imágenes de archivo, editado y animado en After Effects.',videos:['envairo']}],links:[]},
+ {id:'globaltech',role:'Diseño de piezas para redes y publicidad.',tools:'Figma · Photoshop · Illustrator',areas:['social'],kicker:'Social media',cover:'Globaltech',title:'Globaltech',c:['#1637B8','#0B1B4D','#15141A'],img:M+'i/glt-1.webp',pos:'50% 25%',meta:'4 piezas',
+  blurb:'Piezas para redes, pensadas para acompañar la publicidad de productos de tecnología.',
+  summary:'Piezas para las redes de Globaltech, marca que vende tecnología online en todo el país. Se diseñaron para sumar a la publicidad de los productos a promocionar.',
+  steps:[{t:'Las piezas',p:'Posts con consejos de uso y productos destacados, diseñados con Figma, Photoshop e Illustrator.',gallery:G('glt',[1,2,3,4])}],links:[]},
+ {id:'rodi',role:'Diseño de piezas para redes y publicidad.',tools:'Figma · Photoshop · Illustrator · Gemini',areas:['social'],kicker:'Social media',cover:'Tienda Rodi',title:'Tienda Rodi',c:['#C08457','#7A4A2B','#2B1B12'],img:M+'i/rodi-2.webp',pos:'50% 30%',meta:'5 piezas',
+  blurb:'Restyling de redes y piezas para promocionar productos de marroquinería.',
+  summary:'Restyling de las redes de Tienda Rodi, marca de marroquinería de Córdoba, con piezas que acompañan la publicidad de sus productos.',
   steps:[
-   {t:'La marca',p:'Industria comercial. Marroquinería para la provincia de Córdoba.'},
-   {t:'Restyling',p:'Placas con la estética ya aplicada, con la fotografía de producto como eje. Incluye formatos de post y de historia.',gallery:G('rodi',[1,2,3,4,5])},
+   {t:'Restyling',p:'Posts e historias con la fotografía de producto como eje, diseñados con Figma, Photoshop e Illustrator.',gallery:G('rodi',[1,2,3,4,5])},
    {t:'IA para anticipar el resultado',p:'Algunas piezas se pensaron con IA, específicamente con Gemini. Así se pudo mostrar el resultado de ciertos productos antes de la producción fotográfica, y el cliente pudo ver la estética que se buscaba.',chips:['Google Gemini']}],links:[]},
- {id:'wepsys',areas:['social','edicion'],kicker:'Social media · Video',cover:'Wepsys LATAM',title:'Wepsys LATAM',c:['#FF7A00','#1A2A4A','#0A0F1C'],img:M+'i/wep-1.webp',pos:'50% 30%',meta:'3 piezas · 1 video',
-  blurb:'Piezas y un video de presentación para una empresa de tecnología y outsourcing.',
-  summary:'Wepsys LATAM es una empresa de tecnología y outsourcing. Estas son las piezas para sus redes y un video de presentación.',
+ {id:'wepsys',role:'Motion graphics de los videos y diseño de las piezas para redes.',tools:'After Effects · Figma · Illustrator',areas:['social','edicion'],kicker:'Social media · Video',cover:'Wepsys LATAM',title:'Wepsys LATAM',c:['#FF7A00','#1A2A4A','#0A0F1C'],img:M+'i/wep-1.webp',pos:'50% 30%',meta:'3 piezas · 2 videos',
+  blurb:'Videos con motion graphics en After Effects y piezas para redes en Figma e Illustrator.',
+  summary:'Videos y piezas para redes de Wepsys LATAM, empresa de tecnología y outsourcing. Los videos se realizaron íntegramente con motion graphics en After Effects.',
   steps:[
-   {t:'Las piezas',p:'Una línea gráfica oscura y tecnológica, con el naranja de la marca como acento.',gallery:G('wep',[1,2,3])},
-   {t:'El video',p:'Video de presentación en formato vertical.',videos:['wepsys']}],links:[]},
- {id:'wooden',areas:['social','edicion'],kicker:'Social media · Video',cover:'Wooden',title:'Wooden',c:['#43775A','#2B4F3B','#17261E'],img:M+'i/woo-2.webp',pos:'50% 40%',meta:'4 piezas · 1 video',
-  blurb:'Piezas y un video para una marca de muebles y accesorios de madera para bebés y niños.',
-  summary:'Wooden es una marca de muebles y accesorios de madera para bebés y niños. Posts de consejos y de producto, con un estilo cálido y trazos dibujados a mano, y un video de marca.',
-  steps:[{t:'Las piezas',p:'Un checklist para guardar, un combo de producto y una pieza de producto: el mismo estilo cálido en todas.',gallery:G('woo',[1,2,3,4])},
-   {t:'El video',p:'Video vertical con textos en pantalla, pensado para redes.',videos:['wooden-1']}],links:[]},
- {id:'grandiet',areas:['edicion'],kicker:'Edición de video',cover:'Grandiet',title:'Grandiet',c:['#6AA84F','#2E6B3A','#12261A'],img:M+'p/grandiet-1.jpg',pos:'50% 25%',meta:'3 videos',
-  blurb:'Tres videos verticales para redes, con presentadora y subtítulos.',
-  summary:'Videos verticales para las redes de Grandiet.',
-  steps:[{t:'Los videos',p:'Tres piezas de entre 8 y 27 segundos, pensadas para verse en el celular.',videos:['grandiet-1','grandiet-2','grandiet-3']}],links:[]},
- {id:'ismc',areas:['edicion'],kicker:'Edición de video',cover:'ISMC',title:'ISMC',c:['#2B2B33','#5A5A66','#111116'],img:M+'p/ismc-1.jpg',pos:'50% 30%',meta:'2 videos',
-  blurb:'Dos videos verticales con tipografía en movimiento.',
-  summary:'Videos verticales para ISMC, con textos animados sobre imágenes en blanco y negro y en color.',
-  steps:[{t:'Los videos',p:'Dos piezas para redes, con el mensaje escrito en pantalla.',videos:['ismc-1','ismc-2']}],links:[]},
- {id:'ecogas',areas:['edicion'],kicker:'Edición de video',cover:'Ecogas',title:'Ecogas · Presentación corporativa',c:['#2A4BA3','#1B2F6B','#0E1738'],img:M+'p/ecogas.jpg',pos:'50% 50%',meta:'1 video',
-  blurb:'Video horizontal de presentación corporativa.',
-  summary:'Video de presentación corporativa para Ecogas, en formato horizontal.',
-  steps:[{t:'El video',p:'Formato horizontal de 16:9.',videos:['ecogas']}],links:[]},
- {id:'mas-videos',areas:['edicion'],kicker:'Edición de video',cover:'Más videos',title:'Más videos para redes',c:['#F2379B','#5B2BD9','#1E1B4B'],img:M+'p/messi.jpg',pos:'50% 35%',meta:'4 videos',
+   {t:'Las piezas',p:'Algunas piezas se crearon en Figma y otras en Illustrator, con una línea gráfica oscura y tecnológica y el naranja de la marca como acento.',gallery:G('wep',[1,2,3])},
+   {t:'Los videos',p:'Tipografía, formas y transiciones animadas en After Effects.',videos:['wepsys','wepsys-2']}],links:[]},
+ {id:'wooden',role:'Edición, movimientos de cámara y elementos gráficos animados, y diseño de las piezas para redes.',tools:'After Effects · Illustrator',areas:['social','edicion'],kicker:'Social media · Video',cover:'Wooden',title:'Wooden',c:['#43775A','#2B4F3B','#17261E'],img:M+'i/woo-2.webp',pos:'50% 40%',meta:'4 piezas · 1 video',
+  blurb:'Video de marca y piezas para redes, con una identidad visual construida desde la edición.',
+  summary:'Wooden es una marca de muebles y accesorios de madera para bebés y niños. El video parte de material propio de la marca y suma la voz de una creadora de contenido; la edición le da una identidad visual reconocible.',
+  steps:[{t:'Las piezas',p:'Piezas estáticas diseñadas en Illustrator con imágenes propias de la marca, con un mismo estilo cálido en todas.',gallery:G('woo',[1,2,3,4])},
+   {t:'El video',p:'Material filmado por la marca y locución de una actriz de voz. Los movimientos de cámara y los elementos gráficos se crearon en After Effects.',videos:['wooden-1']}],links:[]},
+ {id:'botanica',role:'Diseño editorial, maquetación y composición de imágenes.',tools:'InDesign · Photoshop · Imágenes de archivo',areas:['grafico'],kicker:'Diseño editorial',cover:'Botánica',title:'Botánica · Revista',c:['#3F7D4E','#24502F','#13261A'],img:M+'i/botanica-1.webp',pos:'20% 50%',meta:'Revista',
+  blurb:'Revista temática sobre plantas de interior, maquetada en InDesign.',
+  summary:'Revista temática dedicada a las plantas de interior. Se trabajó con imágenes de archivo editadas en Photoshop y la composición completa se hizo en InDesign.',
+  steps:[{t:'Las páginas',p:'Portada y dobles páginas: títulos, columnas de texto e imágenes integradas a la composición.',one:1,gallery:[{src:M+'i/botanica-1.webp',w:1600,h:1074}]}],links:[]},
+ {id:'recetas',role:'Diseño editorial, maquetación y composición de imágenes.',tools:'InDesign · Photoshop · Fotos propias',areas:['grafico'],kicker:'Diseño editorial',cover:'Revista de recetas',title:'Revista de recetas',c:['#8A4B1F','#4A2610','#1C120B'],img:M+'i/recetas-1.webp',pos:'25% 50%',meta:'Revista',
+  blurb:'Revista temática de cocina, maquetada en InDesign con fotos propias del paso a paso.',
+  summary:'Revista temática de cocina. Combina imágenes trabajadas en Photoshop y fotos propias, que muestran la receta con más claridad.',
+  steps:[{t:'Las páginas',p:'Apertura a página completa, texto en columnas y una grilla de fotos propias con el paso a paso, todo compuesto en InDesign.',one:1,gallery:[{src:M+'i/recetas-1.webp',w:1600,h:1040}]}],links:[]},
+ {id:'bandanorte',role:'Rediseño de los logos, identidad de marca y manual.',tools:'Illustrator · Photoshop',star:true,areas:['grafico'],kicker:'Identidad · Manual de marca',cover:'Banda Norte',title:'Club Banda Norte · Manual de marca',c:['#1E8C3A','#11602A','#0A2E16'],img:M+'i/bandanorte-1.webp',pos:'30% 30%',meta:'Manual de marca',
+  blurb:'Rediseño de la identidad de un club de fútbol y sus disciplinas, con su manual de marca.',
+  summary:'Rediseño de la identidad del Club Banda Norte: el escudo general y los logos de sus disciplinas, como fútbol, básquet, patín y tenis, reunidos en un manual de marca.',
+  steps:[{t:'El manual',p:'Los logos se diseñaron en Illustrator y las imágenes se compusieron en Photoshop. El manual muestra el paso del escudo actual al renovado, sus versiones, las identidades por disciplina y su construcción.',one:1,gallery:[{src:M+'i/bandanorte-1.webp',w:1600,h:1273}]}],links:[]},
+ {id:'avis',role:'Diseño de las tarjetas.',tools:'Illustrator',areas:['grafico'],kicker:'Papelería',cover:'Avis',title:'Avis · Tarjetas personales',c:['#D4002A','#8E0A1F','#1A1A1E'],img:M+'i/avis-2.webp',pos:'50% 50%',meta:'2 versiones',
+  blurb:'Tarjetas personalizadas para una marca de alquiler de autos, diseñadas en Illustrator.',
+  summary:'Tarjetas personalizadas para Avis Panamá, marca de alquiler de autos, diseñadas en Illustrator.',
+  steps:[{t:'Las tarjetas',p:'El frente lleva el logo sobre el rojo de la marca. El dorso reúne las sedes y los teléfonos, o un código QR.',one:1,gallery:[{src:M+'i/avis-1.webp',w:1600,h:1029},{src:M+'i/avis-2.webp',w:1600,h:1029}]}],links:[]},
+ {id:'grandiet',role:'Creación de los elementos gráficos, animación y composición.',tools:'After Effects',areas:['edicion'],kicker:'Edición de video',cover:'Grandiet',title:'Grandiet',c:['#6AA84F','#2E6B3A','#12261A'],img:M+'p/grandiet-1.jpg',pos:'50% 25%',meta:'3 videos',
+  blurb:'Tres videos verticales para redes, con gráficos creados y compuestos en After Effects.',
+  summary:'Videos verticales para las redes de Grandiet. Cada elemento gráfico se creó de forma individual y después se compuso y animó en After Effects.',
+  steps:[{t:'Los videos',p:'Tres piezas de entre 8 y 27 segundos, compuestas y animadas en After Effects.',videos:['grandiet-1','grandiet-2','grandiet-3']}],links:[]},
+ {id:'ismc',role:'Edición, animación de textos y composición de audio.',tools:'After Effects · IA generativa · ElevenLabs · Video de archivo',areas:['edicion'],kicker:'Motion graphics · Video',cover:'ISMC',title:'ISMC',c:['#2B2B33','#5A5A66','#111116'],img:M+'p/ismc-1.jpg',pos:'50% 30%',meta:'2 videos',
+  blurb:'Dos videos con tipografía animada, material de archivo e IA, y locución hecha con ElevenLabs.',
+  summary:'Videos verticales para ISMC que combinan material de archivo y videos generados con IA. Las voces se crearon con ElevenLabs para componer el audio de cada pieza.',
+  steps:[{t:'Los videos',p:'Imágenes de archivo y generadas con IA, textos animados y locución con voces de IA.',videos:['ismc-1','ismc-2']}],links:[]},
+ {id:'ecogas',star:true,role:'Animación de textos, elementos gráficos, transiciones y logo, y composición de los videos.',tools:'After Effects · IA generativa · Video de archivo',areas:['edicion'],kicker:'Motion graphics · Video',cover:'Ecogas',title:'Ecogas',c:['#2A4BA3','#1B2F6B','#0E1738'],img:M+'p/ecogas-arboles.jpg',pos:'50% 60%',meta:'4 videos',
+  blurb:'Tres videos verticales y una presentación corporativa, animados en After Effects.',
+  summary:'Serie de cuatro videos realizados con motion graphics en After Effects. En la composición se integraron recursos generados con IA y material de archivo.',
+  steps:[
+   {t:'2.000 árboles',p:'Los videos de base se generaron con IA y después se animaron en After Effects: textos, transiciones y animación del logo.',videos:['ecogas-arboles']},
+   {t:'Gasista matriculado',p:'Textos y elementos gráficos animados en After Effects, con imágenes de la web de Ecogas integradas a la animación.',videos:['ecogas-gasista']},
+   {t:'¿Te piden instalar una app?',p:'Realizado a partir de video de archivo, con textos y gráficos animados en After Effects.',videos:['ecogas-app']},
+   {t:'Presentación corporativa',p:'Motion graphics en After Effects, en formato horizontal 16:9.',videos:['ecogas']}],links:[]},
+ {id:'mas-videos',role:'Edición de video, animación y creación de elementos gráficos.',tools:'After Effects · Premiere Pro · Photoshop · Canva · Nano Banana · Video de archivo',areas:['edicion'],kicker:'Edición de video',cover:'Más videos',title:'Más videos para redes',c:['#F2379B','#5B2BD9','#1E1B4B'],img:M+'p/messi.jpg',pos:'50% 35%',meta:'4 videos',
   blurb:'Ecommerce Trama, Messi despedida, Objetivos semanales y Villa María Conecta.',
-  summary:'Cuatro videos verticales para redes, de entre 11 y 49 segundos.',
-  steps:[{t:'Los videos',p:'Cada pieza con su propio ritmo y estilo.',videos:['trama','messi','objetivos','villa-maria']}],links:[]},
+  summary:'Cuatro videos verticales para redes. Según la pieza, combinan elementos animados creados en Photoshop o tomados de Canva, video de archivo e IA.',
+  steps:[
+   {t:'Ecommerce Trama',p:'Los elementos animados, como el dinosaurio, se crearon en Photoshop. La animación se trabajó en conjunto entre Photoshop y Premiere.',tools:'Photoshop · Premiere Pro',videos:['trama']},
+   {t:'Messi despedida',p:'Realizado íntegramente con videos de archivo, animados en After Effects y Premiere.',tools:'After Effects · Premiere Pro · Video de archivo',videos:['messi']},
+   {t:'Objetivos semanales',p:'Realizado directamente en After Effects.',tools:'After Effects',videos:['objetivos']},
+   {t:'Villa María Conecta',p:'Video realizado en After Effects. El personaje se creó y se animó con IA (Nano Banana).',tools:'After Effects · Nano Banana',videos:['villa-maria']}],links:[]},
 ];
 
-/* Cinta de piezas: marca, archivo y proyecto que abre al tocar */
-var TILES=[
- {k:'Envairo',img:'env-1.webp',c:'envairo'},{k:'Globaltech',img:'glt-1.webp',c:'globaltech'},{k:'Tienda Rodi',img:'rodi-1.webp',c:'rodi'},{k:'Wepsys LATAM',img:'wep-1.webp',c:'wepsys'},
- {k:'Wooden',img:'woo-1.webp',c:'wooden'},{k:'Envairo',img:'env-3.webp',c:'envairo'},{k:'Globaltech',img:'glt-3.webp',c:'globaltech'},{k:'Tienda Rodi',img:'rodi-2.webp',c:'rodi'},
- {k:'Wepsys LATAM',img:'wep-2.webp',c:'wepsys'},{k:'Wooden',img:'woo-2.webp',c:'wooden'},{k:'Globaltech',img:'glt-4.webp',c:'globaltech'},{k:'Tienda Rodi',img:'rodi-3.webp',c:'rodi'},
- {k:'Wepsys LATAM',img:'wep-3.webp',c:'wepsys'},{k:'Wooden',img:'woo-4.webp',c:'wooden'},{k:'Envairo',img:'env-2.webp',c:'envairo'},{k:'Globaltech',img:'glt-2.webp',c:'globaltech'}
-];
+PROJECTS.sort(function(a,b){return ORDER.indexOf(a.id)-ORDER.indexOf(b.id)});
 
 var BUBBLES=[
  ['Diseño','#D6207F',['Photoshop','Illustrator','InDesign','Affinity','Canva','Figma']],
@@ -662,11 +677,11 @@ var BUBBLES=[
 ];
 
 var JOBS=[
- {d:'Dic 2025 – hoy',n:'GCX',w:'Agencia de publicidad',p:'Diseño y edición de piezas y videos audiovisuales para redes, campañas y anuncios. Presentaciones corporativas.',now:1},
- {d:'Ago 2023 – 2025',n:'Indigo',w:'Agencia de marketing',p:'Diseño gráfico y audiovisual para campañas digitales (Google Ads, Meta Ads). Diseño web con WordPress + Elementor. Presentaciones corporativas. IA generativa para storyboards y animaciones.'},
- {d:'Oct 2022 – Jun 2023',n:'Global Think Technology',w:'Software',p:'Diseño, fotografía y edición de piezas audiovisuales para redes y campañas. Cronogramas de contenido, métricas y presentaciones para clientes. IA generativa para animaciones y materiales.'},
- {d:'Feb 2017 – Jun 2022',n:'Flasharos.acc',w:'Emprendimiento en Instagram',p:'Diseño, fotografía y edición de piezas para redes. Cronograma y seguimiento analítico de la cuenta.'},
- {d:'Ago 2017 – Sep 2018',n:'unouno.agencia',w:'Agencia de publicidad',p:'Diseño, fotografía y edición de piezas audiovisuales para redes y campañas. Cronogramas de contenido y métricas.'}
+ {d:'Dic 2025 – hoy',n:'GCX',w:'Diseñadora gráfica · Agencia de publicidad',p:'Diseño y edición de piezas y videos audiovisuales para redes, campañas y anuncios. Presentaciones corporativas.',now:1},
+ {d:'Ago 2023 – 2025',n:'Indigo',w:'Diseñadora multimedia · Agencia de marketing',p:'Diseño gráfico y audiovisual para campañas digitales (Google Ads, Meta Ads). Diseño web con WordPress + Elementor. Presentaciones corporativas. IA generativa para storyboards y animaciones.'},
+ {d:'Oct 2022 – Jun 2023',n:'Global Think Technology',w:'Community manager · Software',p:'Diseño, fotografía y edición de piezas audiovisuales para redes y campañas. Cronogramas de contenido, métricas y presentaciones para clientes. IA generativa para animaciones y materiales.'},
+ {d:'Feb 2017 – Jun 2022',n:'Flasharos.acc',w:'Emprendedora · Emprendimiento en Instagram',p:'Diseño, fotografía y edición de piezas para redes. Cronograma y seguimiento analítico de la cuenta.'},
+ {d:'Ago 2017 – Sep 2018',n:'unouno.agencia',w:'Community manager · Agencia de publicidad',p:'Diseño, fotografía y edición de piezas audiovisuales para redes y campañas. Cronogramas de contenido y métricas.'}
 ];
 var EDU=[
  ['Licenciatura en Cine y Televisión','Universidad Nacional de Córdoba'],
@@ -690,38 +705,30 @@ document.addEventListener('click',function(e){
   if(id==='top')window.scrollTo({top:0,behavior:reduced()?'auto':'smooth'});else go(id);
 });
 
-/* ---------- ÁREAS (carrusel numerado) ---------- */
-var filter='all';
-function countOf(k){return PROJECTS.filter(function(p){return p.areas.indexOf(k)>-1}).length}
-(function(){
-  var tr=$('#track');
-  tr.innerHTML=AREAS.map(function(a){
-    if(a.locked){
-      return '<div class="acard dark"><div class="a-top"><span class="mono a-tools">'+esc(a.tools)+'</span><span class="mono lock">Confidencial</span></div>'+
-        '<div class="a-bot"><h3>'+esc(a.name)+'</h3><p>'+esc(a.desc)+'</p></div></div>';
-    }
-    var n=countOf(a.k);
-    return '<button class="acard fluted" type="button" data-k="'+a.k+'" style="--a1:'+a.a1+';--a2:'+a.a2+'">'+
-      '<div class="a-top"><span class="mono a-tools">'+esc(a.tools)+'</span><span class="a-go" aria-hidden="true">↗</span></div>'+
-      '<div class="a-bot"><h3>'+esc(a.name)+'</h3><p>'+esc(a.desc)+'</p><span class="mono a-count">'+n+' proyectos</span></div></button>';
-  }).join('');
-  $('#tot').textContent='/'+AREAS.length;
-  tr.addEventListener('click',function(e){
-    var b=e.target.closest('.acard[data-k]');if(!b)return;
-    setFilter(b.getAttribute('data-k'));go('trabajos');
-  });
-  function step(){var c=tr.children[0];if(!c)return 300;var g=parseFloat(getComputedStyle(tr).columnGap)||18;return c.getBoundingClientRect().width+g}
-  function update(){
-    var n=tr.children.length,atEnd=tr.scrollLeft+tr.clientWidth>=tr.scrollWidth-3,atStart=tr.scrollLeft<=3;
-    var i=atEnd?n-1:Math.round(tr.scrollLeft/step());
-    $('#cur').textContent=pad(Math.max(0,Math.min(n-1,i))+1);
-    $('#prev').setAttribute('aria-disabled',atStart);$('#next').setAttribute('aria-disabled',atEnd);
-  }
-  $('#prev').addEventListener('click',function(){tr.scrollBy({left:-step(),behavior:reduced()?'auto':'smooth'})});
-  $('#next').addEventListener('click',function(){tr.scrollBy({left:step(),behavior:reduced()?'auto':'smooth'})});
-  var t;tr.addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(update,40)},{passive:true});
-  window.addEventListener('resize',update);update();
-})();
+/* ---------- ÁREAS ---------- */
+var filter='all',expanded=false;
+$('#agrid').innerHTML=AREAS.map(function(a){
+  return '<button class="acard fluted" type="button" data-k="'+a.k+'" style="--a1:'+a.a1+';--a2:'+a.a2+'">'+
+    '<span class="a-top"><span class="mono a-count">Ver proyectos</span><span class="a-go" aria-hidden="true">↗</span></span>'+
+    '<span class="a-bot"><b class="a-name">'+esc(a.name)+'</b><span class="a-desc">'+esc(a.desc)+'</span><span class="mono a-tools">'+esc(a.tools)+'</span></span></button>';
+}).join('');
+$('#agrid').addEventListener('click',function(e){
+  var b=e.target.closest('.acard');if(!b)return;
+  setFilter(b.getAttribute('data-k'));go('trabajos');
+});
+
+/* ---------- ETIQUETAS DE HERRAMIENTAS (salen del campo tools de cada proyecto) ---------- */
+function tagsHTML(p){
+  if(!p.tools)return '';
+  return '<span class="tags">'+p.tools.split(' · ').map(function(n){
+    var g=BUBBLES.filter(function(b){return b[2].indexOf(n)>-1})[0],c=g?g[1]:(n==='IA generativa'?'#D63A06':'#8B87A0');
+    return '<span class="tg" style="--tc:'+c+'">'+esc(n)+'</span>';
+  }).join('')+'</span>';
+}
+document.querySelectorAll('.fcard').forEach(function(f){
+  var p=PROJECTS.filter(function(x){return x.id===f.getAttribute('data-case')})[0];
+  if(p)f.querySelector('.fc-p').insertAdjacentHTML('afterend',tagsHTML(p));
+});
 
 /* ---------- TRABAJOS ---------- */
 function fmt(s){var m=Math.floor(s/60),r=s%60;return m+':'+(r<10?'0':'')+r}
@@ -732,15 +739,22 @@ function renderChips(){
 }
 function renderGrid(){
   var list=PROJECTS.filter(function(p){return filter==='all'||p.areas.indexOf(filter)>-1});
+  var short=filter==='all'&&!expanded&&list.length>FIRST,btn=$('#more');
+  btn.parentNode.hidden=!short;btn.textContent='Ver los '+list.length+' proyectos';
+  if(short)list=list.slice(0,FIRST);
   $('#grid').innerHTML=list.map(function(p,i){
     var im=!!p.img;
     var st='--c1:'+p.c[0]+';--c2:'+p.c[1]+';--c3:'+p.c[2]+(im?';--img:url('+p.img+');--pos:'+(p.pos||'50% 30%'):'');
     return '<article class="pj" style="animation-delay:'+(i%6*60)+'ms"><button class="pj-btn" type="button" data-id="'+p.id+'">'+
       '<span class="pj-cover '+(im?'has-img':'fluted')+'" style="'+st+'"><span class="pj-top"><span class="pj-kicker mono">'+esc(p.kicker)+'</span>'+(p.star?'<span class="pj-badge mono">Destacado</span>':'')+'</span>'+(im?'':'<span class="pj-name">'+esc(p.cover)+'</span>')+'</span>'+
-      '<span class="pj-info"><h3>'+esc(p.title)+'</h3><span class="blurb">'+esc(p.blurb)+'</span><span class="pj-foot"><span class="pj-go">Ver recorrido <span aria-hidden="true">↗</span></span>'+(p.meta?'<span class="pj-meta mono">'+esc(p.meta)+'</span>':'')+'</span></span></button></article>';
+      '<span class="pj-info"><h3>'+esc(p.title)+'</h3><span class="blurb">'+esc(p.blurb)+'</span>'+tagsHTML(p)+'<span class="pj-foot"><span class="pj-go">Ver recorrido <span aria-hidden="true">↗</span></span>'+(p.meta?'<span class="pj-meta mono">'+esc(p.meta)+'</span>':'')+'</span></span></button></article>';
   }).join('');
 }
-function setFilter(f){filter=f;renderChips();renderGrid()}
+$('#more').addEventListener('click',function(){
+  expanded=true;renderGrid();
+  var n=document.querySelectorAll('#grid .pj-btn')[FIRST];if(n)n.focus({preventScroll:true});
+});
+function setFilter(f){filter=f;expanded=false;renderChips();renderGrid()}
 $('#chips').addEventListener('click',function(e){var b=e.target.closest('.chip');if(b)setFilter(b.getAttribute('data-f'))});
 renderChips();renderGrid();
 
@@ -750,7 +764,7 @@ function vidHTML(id){
   return '<div class="vid'+(v.wide?' wide':'')+'" data-v="'+id+'"><button class="vid-btn" type="button" aria-label="Reproducir: '+esc(v.t)+'" style="--poster:url('+v.poster+')">'+
     '<span class="play" aria-hidden="true">▶</span><span class="cap"><b>'+esc(v.t)+'</b><small>'+fmt(v.dur)+(v.wide?' · horizontal':'')+'</small></span></button></div>';
 }
-function pauseAll(){document.querySelectorAll('video').forEach(function(x){try{x.pause()}catch(e){}})}
+function pauseAll(){document.querySelectorAll('video:not([data-auto])').forEach(function(x){try{x.pause()}catch(e){}})}
 function playVid(box){
   if(box.querySelector('video'))return;
   var v=VIDEOS[box.getAttribute('data-v')];pauseAll();
@@ -770,9 +784,10 @@ function stepHTML(p,s){
   if(s.flow)h+='<div class="flow">'+s.flow.map(function(c,i){return (i?'<em>→</em>':'')+'<span>'+esc(c)+'</span>'}).join('')+'</div>';
   if(s.list)h+='<ul class="olist">'+s.list.map(function(c){return '<li>'+esc(c)+'</li>'}).join('')+'</ul>';
   if(s.prompt)h+='<div class="prompt"><small>Prompt utilizado</small>'+esc(s.prompt)+'</div>';
-  if(s.gallery)h+='<div class="gal">'+s.gallery.map(function(g,i){
+  if(s.gallery)h+='<div class="gal'+(s.one?' one':'')+'">'+s.gallery.map(function(g,i){
     return '<button class="gi" type="button" data-i="'+i+'" aria-label="Ampliar pieza '+(i+1)+' de '+s.gallery.length+'"><img src="'+g.src+'" width="'+g.w+'" height="'+g.h+'" loading="lazy" decoding="async" alt="'+esc(p.title)+', pieza '+(i+1)+'"></button>';
   }).join('')+'</div>';
+  if(s.tools)h+=tagsHTML(s);
   if(s.videos)h+='<div class="vrow">'+s.videos.map(vidHTML).join('')+'</div>';
   if(s.shot)h+='<div class="browser"><div class="bbar"><i></i><i></i><i></i><span class="mono">Diseño completo</span><button class="mini scrollgo" type="button">▶ Recorrer</button></div>'+
     '<div class="bview" tabindex="0" role="region" aria-label="Página completa, desplazable"><img src="'+s.shot.src+'" width="'+s.shot.w+'" height="'+s.shot.h+'" alt="'+esc(s.shot.alt)+'" decoding="async"></div></div>';
@@ -789,6 +804,7 @@ function renderCase(){
       '<button class="case-x" type="button" aria-label="Cerrar">✕</button>'+
       '<div class="case-meta"><span class="pill">'+esc(p.kicker)+'</span>'+(p.meta?'<span class="pill">'+esc(p.meta)+'</span>':'')+'</div>'+
       '<h2 id="case-title">'+esc(p.title)+'</h2><p>'+esc(p.summary)+'</p></div>'+
+    (p.goal||p.role||p.tools?'<dl class="ficha">'+[['Objetivo',p.goal],['Qué hice',p.role],['Herramientas',p.tools]].map(function(f){return f[1]?'<div><dt class="mono">'+f[0]+'</dt><dd>'+(f[1]===p.tools?tagsHTML(p):esc(f[1]))+'</dd></div>':''}).join('')+'</dl>':'')+
     '<div class="case-main"><div class="steps" role="tablist" aria-label="Recorrido del proyecto"><span class="mono">Recorrido</span>'+steps+'</div>'+
     '<div class="detail" id="detail" role="tabpanel">'+stepHTML(p,p.steps[stepIdx])+'</div>'+
     (links?'<div class="case-links">'+links+'</div>':'')+'</div></div>';
@@ -850,18 +866,16 @@ document.addEventListener('keydown',function(e){
   if(e.key==='ArrowLeft')stepLb(-1);else if(e.key==='ArrowRight')stepLb(1);
 });
 
-/* ---------- SOCIAL EN MOVIMIENTO ---------- */
+/* ---------- VIDEOS QUE SE REPRODUCEN SOLOS (sin sonido, solo si están a la vista) ---------- */
 (function(){
-  function set(list,dup){return list.map(function(t){
-    return '<button class="tile" type="button" data-case="'+t.c+'" aria-label="Ver el proyecto '+esc(t.k)+'"'+(dup?' aria-hidden="true" tabindex="-1"':'')+' style="--bgt:url('+M+'i/'+t.img+') center/cover"><span class="mono">'+esc(t.k)+'</span></button>';
-  }).join('')}
-  function row(list){return set(list,false)+set(list,true)}
-  $('#reelA').innerHTML=row(TILES.slice(0,8));
-  $('#reelB').innerHTML=row(TILES.slice(8).reverse());
+  var list=[].slice.call(document.querySelectorAll('video[data-auto]'));
+  function run(v){if(!v.src)v.src=v.getAttribute('data-auto');var p=v.play();if(p&&p.catch)p.catch(function(){})}
+  if(reduced()||!('IntersectionObserver' in window))return;
+  var io=new IntersectionObserver(function(en){en.forEach(function(e){
+    if(!e.isIntersecting)e.target.pause();else run(e.target);
+  })},{threshold:.25});
+  list.forEach(function(v){io.observe(v)});
 })();
-
-/* ---------- VIDEOS ---------- */
-$('#vgrid').innerHTML=V.map(function(v){return vidHTML(v[0])}).join('');
 
 /* ---------- SOBRE MÍ ---------- */
 (function(){
@@ -875,6 +889,62 @@ $('#vgrid').innerHTML=V.map(function(v){return vidHTML(v[0])}).join('');
     return '<div class="job'+(j.now?' now':'')+'"><span class="mono">'+esc(j.d)+'</span><div><h4>'+esc(j.n)+'</h4><div class="where">'+esc(j.w)+'</div><p>'+esc(j.p)+'</p></div></div>';
   }).join('');
   $('#edu').innerHTML=EDU.map(function(e){return '<li><b>'+esc(e[0])+'</b><span>'+esc(e[1])+'</span></li>'}).join('');
+})();
+
+/* ---------- FONDO ESTRIADO DE CONTACTO ---------- */
+(function(){
+  var cv=$('#ribs');if(!cv||!cv.getContext)return;
+  var ctx=cv.getContext('2d'),src=document.createElement('canvas'),s=src.getContext('2d');
+  var W=0,H=0,dpr=1,running=false,last=0;
+  /* colores del arco, de adentro hacia afuera */
+  var ARC=[[0,'#05040C'],[.16,'#12041F'],[.3,'#3A0638'],[.42,'#B0054A'],[.52,'#E30A47'],[.63,'#F5603F'],[.74,'#FCA05C'],[.83,'#EFC79B'],[.89,'#4E9DB0'],[.94,'#0B4A74'],[1,'#04152F']];
+  function glow(x,y,rx,ry,c,a){
+    s.save();s.translate(x,y);s.scale(rx,ry);
+    var g=s.createRadialGradient(0,0,0,0,0,1);g.addColorStop(0,'rgba('+c+','+a+')');g.addColorStop(.5,'rgba('+c+','+a*.45+')');g.addColorStop(1,'rgba('+c+',0)');
+    s.fillStyle=g;s.fillRect(-1,-1,2,2);s.restore();
+  }
+  function size(){
+    var r=cv.parentElement.getBoundingClientRect();
+    dpr=Math.min(window.devicePixelRatio||1,2);W=Math.max(1,Math.round(r.width));H=Math.max(1,Math.round(r.height));
+    cv.width=W*dpr;cv.height=H*dpr;src.width=Math.max(2,Math.round(W/2));src.height=Math.max(2,Math.round(H/2));
+  }
+  function paint(t){
+    var w=src.width,h=src.height,a=Math.sin(t*.00022),b=Math.cos(t*.00017);
+    s.globalCompositeOperation='source-over';s.fillStyle='#04152F';s.fillRect(0,0,w,h);
+    /* arco: círculo interno corrido hacia arriba a la izquierda, así la banda se abre abajo a la derecha */
+    s.save();s.translate(w*(-.06+a*.02),h*(1.02+b*.03));s.scale(w*1.02,h*1.08);
+    var g=s.createRadialGradient(-.04,-.1,.2,0,0,1);
+    ARC.forEach(function(c){g.addColorStop(c[0],c[1])});
+    s.fillStyle=g;s.beginPath();s.arc(0,0,1,0,7);s.fill();s.restore();
+    glow(w*(-.02+a*.02),h*(.56+b*.04),w*.42,h*.42,'4,30,84',1);
+    glow(w*(-.02+a*.02),h*(.4+b*.04),w*.36,h*.3,'0,158,200',1);
+    s.globalCompositeOperation='screen';
+    glow(w*1.04,h*(.16+a*.04),w*.2,h*.42,'120,180,190',.8);
+    s.globalCompositeOperation='source-over';
+    var sw=Math.max(18,Math.min(30,W/36)),n=Math.ceil(W/sw),k=w/W,win=sw*3.2*k;
+    for(var i=0;i<n;i++){
+      var x=i*sw,sx=Math.max(0,Math.min(w-win,(x-sw*1.1)*k));
+      ctx.drawImage(src,sx,0,win,h,Math.floor(x*dpr),0,Math.ceil(sw*dpr)+1,cv.height);
+      var e=ctx.createLinearGradient(x*dpr,0,(x+sw)*dpr,0);
+      e.addColorStop(0,'rgba(255,255,255,.13)');e.addColorStop(.12,'rgba(255,255,255,.02)');e.addColorStop(.6,'rgba(0,0,0,0)');e.addColorStop(1,'rgba(0,0,10,.3)');
+      ctx.fillStyle=e;ctx.fillRect(Math.floor(x*dpr),0,Math.ceil(sw*dpr),cv.height);
+    }
+  }
+  function loop(t){if(!running)return;if(t-last>32){last=t;paint(t)}requestAnimationFrame(loop)}
+  size();paint(0);
+  function redo(){size();paint(last)}
+  if('ResizeObserver' in window)new ResizeObserver(redo).observe(cv.parentElement);else window.addEventListener('resize',redo);
+  if('IntersectionObserver' in window&&!reduced())new IntersectionObserver(function(en){
+    var v=en[0].isIntersecting;if(v&&!running){running=true;requestAnimationFrame(loop)}else if(!v)running=false;
+  }).observe(cv);
+})();
+
+/* ---------- BOTÓN FLOTANTE: aparece al pasar la portada y se oculta al llegar a contacto ---------- */
+(function(){
+  var f=$('#fab'),a=$('#inicio'),b=$('#contacto'),q=false;
+  function upd(){q=false;f.classList.toggle('on',a.getBoundingClientRect().bottom<120&&b.getBoundingClientRect().top>innerHeight-90)}
+  function ask(){if(!q){q=true;requestAnimationFrame(upd)}}
+  window.addEventListener('scroll',ask,{passive:true});window.addEventListener('resize',ask);upd();
 })();
 
 /* ---------- COPIAR MAIL ---------- */
@@ -944,7 +1014,7 @@ $('#copy').addEventListener('click',function(){
    galleries, dialogs, videos or the animated canvas. Storage is optional. */
 (function(){
   'use strict';
-  var translations={"Diseño que se ve, se mira y se usa.":"Design that's seen, watched and used.","Descargar CV (PDF)":"Download CV (PDF)","Currículum en PDF":"Résumé (PDF)","Descargar ↓":"Download ↓","Abrir menú":"Open menu","Cerrar menú":"Close menu","Página completa del sitio de Pampa Studio":"Full page of the Pampa Studio website","Presenta el estudio y sus experiencias (Pilates Reformer y Tower, nutrición, osteopatía y masaje terapéutico) y lleva a cada visitante a reservar. Recorré la página de arriba hacia abajo.":"It presents the studio and its experiences (Reformer and Tower Pilates, nutrition, osteopathy and therapeutic massage) and leads each visitor to book. Scroll through the page from top to bottom.","Diseñadora multimedia":"Multimedia designer","Secciones":"Sections","Lo que hago":"What I do","Trabajos":"Work","Sobre mí":"About me","Contacto":"Contact","Presentación":"Introduction","Diseñadora":"Designer","Portafolio 2026":"Portfolio 2026","Diseño, video, presentaciones corporativas y experiencia de usuario para marcas que quieren sentirse únicas.":"Design, video, corporate presentations and user experiences for brands that want to stand out.","Ver trabajos ↗":"View work ↗","Quién soy":"About me","Diseño y edición audiovisual":"Design & video editing","Áreas":"Expertise","Lo que hago,":"What I do,","de la idea a la pieza final.":"from the first idea to the finished piece.","Elegí un área y te llevo a sus trabajos. Deslizá para ver las demás.":"Choose an area to explore the work. Swipe to discover more.","Área anterior":"Previous area","Área siguiente":"Next area","Proyecto destacado":"Featured project","Proyecto destacado · Diseño web":"Featured project · Web design","Sitio web de un estudio de Pilates en Barcelona. Reservas, packs de clases, tienda y reseñas en un recorrido simple.":"A website for a Pilates studio in Barcelona. Bookings, class packages, a shop and reviews in one seamless experience.","Visitar el sitio ↗":"Visit website ↗","Ver el recorrido":"Explore the project","Experiencias":"Experiences","Pilates, nutrición, osteopatía y masaje terapéutico":"Pilates, nutrition, osteopathy and therapeutic massage","Reservas":"Bookings","Online, desde la web y desde la app":"Online, through the website or app","Packs":"Class packages","Mini, Medium y Full":"Mini, Medium and Full","Tienda":"Shop","Merchandising de la marca":"Branded merchandise","Reseñas":"Reviews","Opiniones de clientes en Google":"Customer reviews on Google","Comunidad":"Community","Clases reducidas y cercanas":"Small classes with a personal touch","Cada proyecto,":"Every project,","con su recorrido":"with a story to tell","Abrí un proyecto para ver cómo se pensó: del problema al resultado.":"Open a project to explore the thinking behind it, from the challenge to the outcome.","Filtrar por área":"Filter by expertise","Piezas":"Selected","varias":"social content","Planificación y diseño para Instagram. Pasá el mouse para frenar la cinta.":"Content planning and design for Instagram. Hover over the gallery to pause it.","Ediciones":"Video editing","Video para redes,":"Video for social media,","YouTube y publicidad":"YouTube and advertising","Cada edición nace de reuniones con el cliente para definir objetivos y lineamientos de marca.":"Every edit starts with client meetings to define the goals and brand guidelines.","Entre el diseño, el video y":"Bringing together design, video and","la experiencia de usuario":"user experience","Soy diseñadora multimedia. Me formé en la Lic. de Cine y Televisión en la UNC y, desde el diseño gráfico, en la Tecnicatura en Diseño Gráfico Digital de la UTN. Integro las dos formaciones para cruzar conocimiento.":"I’m a multimedia designer with a background in Film and Television at the National University of Córdoba (UNC) and Digital Graphic Design at the National Technological University (UTN). I bring both disciplines together in my work.","Uso inteligencia artificial para probar ideas más rápido y siempre con un proceso detrás: brief, research, prototipo y resultado. Me gusta el trabajo en equipos que mezclan perfiles.":"I use AI to explore ideas faster, always guided by a clear process: briefing, research, prototyping and delivery. I enjoy working in multidisciplinary teams.","Herramientas que uso":"My toolkit","Experiencia":"Experience","Formación":"Education & training","Trabajemos juntos":"Let’s work together","Mail":"Email","Copiar":"Copy","Copiado":"Copied","Seleccionado":"Selected","Escribir ↗":"Message me ↗","Abrir ↗":"Open ↗","© 2026 Shirley Giuliano · Diseñadora":"© 2026 Shirley Giuliano · Designer","Volver arriba ↑":"Back to top ↑","Imagen ampliada":"Enlarged image","Anterior":"Previous","Siguiente":"Next","Cerrar":"Close","Diseño UX y web":"UX & web design","Apps, flujos y landing pages pensados desde la experiencia de usuario: brief, research, wireframes y diseño final.":"Apps, user flows and landing pages built around the user experience: briefing, research, wireframes and final design.","Planificación y diseño de piezas para Instagram, con fotografía de producto y apoyo de IA para anticipar el resultado.":"Instagram content planning and design, combining product photography with AI to preview creative concepts.","Edición de video":"Video editing","Videos para redes, YouTube y publicidad, con material propio, del cliente o de archivo.":"Video for social media, YouTube and advertising, using original footage, client assets or stock material.","Presentaciones corporativas":"Corporate presentations","Presentaciones en PowerPoint con jerarquía clara y recursos gráficos propios. Por confidencialidad de los clientes, no se muestran públicamente.":"PowerPoint presentations with a clear visual hierarchy and custom graphics. These projects are kept private to respect client confidentiality.","Confidencial":"Confidential","Todos":"All","UX/UI y web":"UX/UI & web","Wepsys LATAM · Presentación":"Wepsys LATAM · Introduction","Wooden · Video de marca":"Wooden · Brand video","Messi despedida":"Messi farewell","Objetivos semanales":"Weekly goals","Ecogas · Presentación corporativa":"Ecogas · Corporate presentation","Diseño web · WordPress":"Web design · WordPress","Sitio web de un estudio de Pilates en Barcelona: reservas, packs, tienda y reseñas.":"A website for a Pilates studio in Barcelona: bookings, class packages, a shop and reviews.","Sitio web de Pampa Studio, un estudio de Pilates en Barcelona con clases reducidas, instructores profesionales y una comunidad cercana.":"A website for Pampa Studio, a Pilates studio in Barcelona offering small classes, professional instructors and a welcoming community.","El sitio":"The website","Presenta el estudio y sus experiencias (Pilates Reformer y Tower, nutrición, osteopatía y masaje terapéutico) y lleva a cada visitante a reservar.":"The site introduces the studio and its services—Reformer and Tower Pilates, nutrition, osteopathy and therapeutic massage—and guides visitors towards booking.","Qué puede hacer el visitante":"What visitors can do","El recorrido del sitio resuelve lo que más se busca en un estudio:":"The website makes it easy to find everything visitors need from a studio:","Reservar clases online":"Book classes online","Comprar packs de clases: Mini, Medium y Full":"Buy class packages: Mini, Medium and Full","Comprar merchandising de la marca en la tienda":"Shop for branded merchandise","Leer reseñas de clientes en Google":"Read customer reviews on Google","Descargar la app para reservar y anotarse en la lista de espera":"Download the app to book classes and join the waiting list","Herramientas":"Tools","Construido en WordPress con Elementor.":"Built with WordPress and Elementor.","Diseño web · Landing":"Web design · Landing page","Página completa":"Full page","Landing para una desarrolladora inmobiliaria de Córdoba: proyectos, inversión y trayectoria.":"A landing page for a property developer in Córdoba, showcasing projects, investment opportunities and company history.","Landing page para REGAM, empresa argentina con más de 50 años de trayectoria en construcción y desarrollo inmobiliario, nacida en Córdoba.":"A landing page for REGAM, an Argentine construction and property development company founded in Córdoba with over 50 years of experience.","La página completa":"The full page","Recorré el diseño de arriba hacia abajo.":"Explore the full design from top to bottom.","Diseño completo de la landing de REGAM":"Full landing page design for REGAM","Estructura":"Structure","La página ordena el mensaje de la empresa en bloques claros.":"The page presents the company’s message in clearly defined sections.","Portada con la propuesta de valor: “Somos desarrollo”":"Hero section featuring the value proposition: “We are development”","Emprendimientos en curso, en carrusel":"A carousel of current developments","Invertí con REGAM: el proceso en seis etapas, de la demanda a la operación":"Invest with REGAM: a six-stage process, from demand analysis to operation","Trayectoria, historia y cifras":"Company background, history and key figures","Formulario de contacto":"Contact form","Landing para una consultora de comunicación y marketing político con sedes en tres países.":"A landing page for a political communications and marketing consultancy with offices in three countries.","Landing page para POLITICS, compañía de comunicación y marketing político con casa central en Córdoba y sedes en Santo Domingo y Miami.":"A landing page for POLITICS, a political communications and marketing company headquartered in Córdoba, with offices in Santo Domingo and Miami.","Diseño completo de la landing de Politics":"Full landing page design for Politics","Una página sobria, con tipografía editorial y un acento dorado.":"A refined page with editorial typography and gold accents.","Portada: estrategia, comunicación y datos para construir liderazgo político":"Hero section: strategy, communication and data to build political leadership","Capacidades y servicios":"Capabilities and services","Politics insights: análisis y reflexión":"Politics insights: analysis and perspectives","Partners y mapa de sedes":"Partners and an office location map","Anuncios y un video para una empresa de gestión y transporte de residuos.":"Ads and a video for a waste management and transport company.","Envairo es una empresa de gestión y transporte de residuos para empresas, con servicio en CABA y AMBA y en Neuquén y Río Negro.":"Envairo provides waste management and transport services for businesses in Buenos Aires and its metropolitan area, as well as Neuquén and Río Negro.","Las piezas":"The designs","Tres anuncios verticales con un mensaje claro y un llamado a la acción en cada uno.":"Three portrait-format ads, each with a clear message and call to action.","El video":"The video","Video vertical para redes.":"Portrait-format video for social media.","Posts para el Instagram de una marca de tecnología que vende online a todo el país.":"Instagram posts for a technology retailer serving customers nationwide through its online store.","Globaltech es una marca comercial que vende productos de tecnología por internet y para todo el país. Acá hay algunos de los posts realizados para su Instagram.":"Globaltech is a technology retailer with an online store serving customers nationwide. This selection showcases posts created for its Instagram account.","La marca":"The brand","Industria comercial. Tecnología con venta online y alcance nacional.":"Retail. Technology products sold online nationwide.","Posts para Instagram con planificación y diseño: consejos de uso y productos destacados.":"Instagram content planning and design, featuring practical tips and product highlights.","Restyling de redes para una marca de marroquinería, con la fotografía de producto al frente.":"A social media refresh for a leather goods brand, with product photography taking centre stage.","Tienda Rodi vende productos de marroquinería en la provincia de Córdoba. Se trabajó el restyling de sus redes sociales, priorizando la fotografía de producto y un estilo más cuidado.":"Tienda Rodi sells leather goods in the province of Córdoba. The social media refresh puts product photography first and introduces a more polished visual style.","Industria comercial. Marroquinería para la provincia de Córdoba.":"Retail. Leather goods for customers in the province of Córdoba.","Restyling":"Visual refresh","Placas con la estética ya aplicada, con la fotografía de producto como eje. Incluye formatos de post y de historia.":"Designs applying the refreshed visual identity, centred on product photography. Includes feed posts and Stories.","IA para anticipar el resultado":"Using AI to preview the result","Algunas piezas se pensaron con IA, específicamente con Gemini. Así se pudo mostrar el resultado de ciertos productos antes de la producción fotográfica, y el cliente pudo ver la estética que se buscaba.":"Some concepts were developed using AI, specifically Gemini. This made it possible to preview selected products before the photoshoot and show the client the intended visual direction.","Piezas y un video de presentación para una empresa de tecnología y outsourcing.":"Social media designs and an introductory video for a technology and outsourcing company.","Wepsys LATAM es una empresa de tecnología y outsourcing. Estas son las piezas para sus redes y un video de presentación.":"Wepsys LATAM is a technology and outsourcing company. This project includes social media designs and an introductory video.","Una línea gráfica oscura y tecnológica, con el naranja de la marca como acento.":"A dark, technology-inspired visual style, accented with the brand’s signature orange.","Video de presentación en formato vertical.":"A portrait-format introductory video.","Piezas y un video para una marca de muebles y accesorios de madera para bebés y niños.":"Social media designs and a video for a brand of wooden furniture and accessories for babies and children.","Wooden es una marca de muebles y accesorios de madera para bebés y niños. Posts de consejos y de producto, con un estilo cálido y trazos dibujados a mano, y un video de marca.":"Wooden makes wooden furniture and accessories for babies and children. The project includes tips and product posts with warm visuals and hand-drawn details, alongside a brand video.","Un checklist para guardar, un combo de producto y una pieza de producto: el mismo estilo cálido en todas.":"A saveable checklist, a product bundle and a product feature, all sharing the same warm visual style.","Video vertical con textos en pantalla, pensado para redes.":"Portrait-format video with on-screen text, created for social media.","Tres videos verticales para redes, con presentadora y subtítulos.":"Three portrait-format social media videos featuring a presenter and subtitles.","Videos verticales para las redes de Grandiet.":"Portrait-format videos for Grandiet’s social media channels.","Los videos":"The videos","Tres piezas de entre 8 y 27 segundos, pensadas para verse en el celular.":"Three videos ranging from 8 to 27 seconds, designed for mobile viewing.","Dos videos verticales con tipografía en movimiento.":"Two portrait-format videos featuring animated typography.","Videos verticales para ISMC, con textos animados sobre imágenes en blanco y negro y en color.":"Portrait-format videos for ISMC, with animated text over black-and-white and colour imagery.","Dos piezas para redes, con el mensaje escrito en pantalla.":"Two social media videos with on-screen messaging.","Video horizontal de presentación corporativa.":"A landscape-format corporate introduction video.","Video de presentación corporativa para Ecogas, en formato horizontal.":"A landscape-format corporate introduction video for Ecogas.","Formato horizontal de 16:9.":"16:9 landscape format.","Más videos":"More videos","Más videos para redes":"More social media videos","Ecommerce Trama, Messi despedida, Objetivos semanales y Villa María Conecta.":"Ecommerce Trama, Messi farewell, Weekly goals and Villa María Conecta.","Cuatro videos verticales para redes, de entre 11 y 49 segundos.":"Four portrait-format social media videos, ranging from 11 to 49 seconds.","Cada pieza con su propio ritmo y estilo.":"Each video has its own rhythm and style.","Diseño":"Design","IA":"AI","Recursos":"Resources","Presentaciones":"Presentations","Dic 2025 – hoy":"Dec 2025 – Present","Ago 2023 – 2025":"Aug 2023 – 2025","Oct 2022 – Jun 2023":"Oct 2022 – Jun 2023","Ago 2017 – Sep 2018":"Aug 2017 – Sep 2018","Agencia de publicidad":"Advertising agency","Agencia de marketing":"Marketing agency","Emprendimiento en Instagram":"Instagram business","Diseño y edición de piezas y videos audiovisuales para redes, campañas y anuncios. Presentaciones corporativas.":"Design and video editing for social media, campaigns and advertising. Corporate presentations.","Diseño gráfico y audiovisual para campañas digitales (Google Ads, Meta Ads). Diseño web con WordPress + Elementor. Presentaciones corporativas. IA generativa para storyboards y animaciones.":"Graphic design and video production for digital campaigns (Google Ads, Meta Ads). Web design with WordPress and Elementor. Corporate presentations. Generative AI for storyboards and animation.","Diseño, fotografía y edición de piezas audiovisuales para redes y campañas. Cronogramas de contenido, métricas y presentaciones para clientes. IA generativa para animaciones y materiales.":"Design, photography and video editing for social media and campaigns. Content calendars, performance metrics and client presentations. Generative AI for animation and creative assets.","Diseño, fotografía y edición de piezas para redes. Cronograma y seguimiento analítico de la cuenta.":"Design, photography and content editing for social media. Content scheduling and account analytics.","Diseño, fotografía y edición de piezas audiovisuales para redes y campañas. Cronogramas de contenido y métricas.":"Design, photography and video editing for social media and campaigns. Content calendars and performance metrics.","Licenciatura en Cine y Televisión":"Bachelor’s Degree in Film and Television","Universidad Nacional de Córdoba":"National University of Córdoba","Tecnicatura en Diseño Gráfico Digital":"University Technical Degree in Digital Graphic Design","Motion Graphics y Edición de video":"Motion Graphics & Video Editing","Diseño UX/UI":"UX/UI Design","Desarrollo Web":"Web Development","Marketing Digital y Social Media":"Digital Marketing & Social Media","Destacado":"Featured","Ver recorrido":"Explore project","Prompt utilizado":"Prompt used","Diseño completo":"Full design","▶ Recorrer":"▶ Explore","❚❚ Pausar":"❚❚ Pause","Página completa, desplazable":"Full page, scrollable","Recorrido del proyecto":"Project walkthrough","Recorrido":"Walkthrough","Shirley Giuliano · Diseño, video y experiencia de usuario":"Shirley Giuliano · Design, video & user experience","Shirley Giuliano · Diseñadora multimedia":"Shirley Giuliano · Multimedia designer","Portafolio de Shirley Giuliano, diseñadora multimedia: diseño web y UX, social media, edición de video y presentaciones corporativas.":"Shirley Giuliano’s multimedia design portfolio: web and UX design, social media, video editing and corporate presentations."};
+  var translations={"Shirley Giuliano - Diseñadora multimedia":"Shirley Giuliano - Multimedia Designer","IA generativa":"Generative AI","Video de archivo":"Stock footage","CV en español":"CV in Spanish","CV en inglés":"CV in English","Español ↓":"Spanish ↓","Inglés ↓":"English ↓","Descargar CV en español":"Download CV in Spanish","Descargar CV en inglés":"Download CV in English","Ver proyectos":"View projects","Diseño editorial y de marca":"Editorial & brand design","Editorial y marca":"Editorial & brand","Wepsys LATAM · Reel":"Wepsys LATAM · Reel","Ecogas · Gasista matriculado":"Ecogas · Licensed gas fitter","Ecogas · ¿Te piden instalar una app?":"Ecogas · Asked to install an app?","Ecogas · 2.000 árboles":"Ecogas · 2,000 trees","Videos para redes":"Social media videos","Presentación corporativa":"Corporate introduction","Diseño editorial":"Editorial design","Botánica · Revista":"Botánica · Magazine","Revista":"Magazine","Las páginas":"The pages","Revista de recetas":"Recipe magazine","Identidad · Manual de marca":"Identity · Brand guidelines","Club Banda Norte · Manual de marca":"Club Banda Norte · Brand guidelines","Manual de marca":"Brand guidelines","El manual":"The guidelines","Papelería":"Stationery","Avis · Tarjetas personales":"Avis · Business cards","2 versiones":"2 versions","Las tarjetas":"The cards","El frente lleva el logo sobre el rojo de la marca. El dorso reúne las sedes y los teléfonos, o un código QR.":"The front sets the logo on the brand red. The back lists locations and phone numbers, or carries a QR code.","Diseño que se ve, se mira y se usa.":"Design that's seen, watched and used.","Descargar CV (PDF)":"Download CV (PDF)","Currículum en PDF":"Résumé (PDF)","Descargar ↓":"Download ↓","Abrir menú":"Open menu","Cerrar menú":"Close menu","Página completa del sitio de Pampa Studio":"Full page of the Pampa Studio website","Presenta el estudio y sus experiencias (Pilates Reformer y Tower, nutrición, osteopatía y masaje terapéutico) y lleva a cada visitante a reservar. Recorré la página de arriba hacia abajo.":"It presents the studio and its experiences (Reformer and Tower Pilates, nutrition, osteopathy and therapeutic massage) and leads each visitor to book. Scroll through the page from top to bottom.","Diseñadora multimedia":"Multimedia designer","Secciones":"Sections","Lo que hago":"What I do","Trabajos":"Work","Sobre mí":"About me","Contacto":"Contact","Presentación":"Introduction","Diseñadora":"Designer","Portafolio 2026":"Portfolio 2026","Ver trabajos ↗":"View work ↗","Quién soy":"About me","Diseño y edición audiovisual":"Design & video editing","Áreas":"Expertise","Lo que hago,":"What I do,","de la idea a la pieza final.":"from the first idea to the finished piece.","Área anterior":"Previous area","Área siguiente":"Next area","Proyecto destacado":"Featured project","Proyecto destacado · Diseño web":"Featured project · Web design","Visitar el sitio ↗":"Visit website ↗","Ver el recorrido":"Explore the project","Experiencias":"Experiences","Reservas":"Bookings","Online, desde la web y desde la app":"Online, through the website or app","Packs":"Class packages","Mini, Medium y Full":"Mini, Medium and Full","Tienda":"Shop","Merchandising de la marca":"Branded merchandise","Reseñas":"Reviews","Opiniones de clientes en Google":"Customer reviews on Google","Comunidad":"Community","Clases reducidas y cercanas":"Small classes with a personal touch","Cada proyecto,":"Every project,","con su recorrido":"with a story to tell","Filtrar por área":"Filter by expertise","Piezas":"Selected","varias":"social content","Ediciones":"Video editing","Video para redes,":"Video for social media,","YouTube y publicidad":"YouTube and advertising","Entre el diseño, el video y":"Bringing together design, video and","la experiencia de usuario":"user experience","Soy diseñadora multimedia. Me formé en la Lic. de Cine y Televisión en la UNC y, desde el diseño gráfico, en la Tecnicatura en Diseño Gráfico Digital de la UTN. Integro las dos formaciones para cruzar conocimiento.":"I’m a multimedia designer with a background in Film and Television at the National University of Córdoba (UNC) and Digital Graphic Design at the National Technological University (UTN). I bring both disciplines together in my work.","Uso inteligencia artificial para probar ideas más rápido y siempre con un proceso detrás: brief, research, prototipo y resultado. Me gusta el trabajo en equipos que mezclan perfiles.":"I use AI to explore ideas faster, always guided by a clear process: briefing, research, prototyping and delivery. I enjoy working in multidisciplinary teams.","Herramientas que uso":"My toolkit","Experiencia":"Experience","Formación":"Education & training","Trabajemos juntos":"Let’s work together","Mail":"Email","Copiar":"Copy","Copiado":"Copied","Seleccionado":"Selected","Escribir ↗":"Message me ↗","Abrir ↗":"Open ↗","© 2026 Shirley Giuliano · Diseñadora":"© 2026 Shirley Giuliano · Designer","Volver arriba ↑":"Back to top ↑","Imagen ampliada":"Enlarged image","Anterior":"Previous","Siguiente":"Next","Cerrar":"Close","Diseño UX y web":"UX & web design","Edición de video":"Video editing","Presentaciones corporativas":"Corporate presentations","Confidencial":"Confidential","Todos":"All","UX/UI y web":"UX/UI & web","Wepsys LATAM · Presentación":"Wepsys LATAM · Introduction","Wooden · Video de marca":"Wooden · Brand video","Messi despedida":"Messi farewell","Objetivos semanales":"Weekly goals","Ecogas · Presentación corporativa":"Ecogas · Corporate presentation","Diseño web · WordPress":"Web design · WordPress","El sitio":"The website","Presenta el estudio y sus experiencias (Pilates Reformer y Tower, nutrición, osteopatía y masaje terapéutico) y lleva a cada visitante a reservar.":"The site introduces the studio and its services—Reformer and Tower Pilates, nutrition, osteopathy and therapeutic massage—and guides visitors towards booking.","Qué puede hacer el visitante":"What visitors can do","El recorrido del sitio resuelve lo que más se busca en un estudio:":"The website makes it easy to find everything visitors need from a studio:","Reservar clases online":"Book classes online","Comprar packs de clases: Mini, Medium y Full":"Buy class packages: Mini, Medium and Full","Comprar merchandising de la marca en la tienda":"Shop for branded merchandise","Leer reseñas de clientes en Google":"Read customer reviews on Google","Descargar la app para reservar y anotarse en la lista de espera":"Download the app to book classes and join the waiting list","Herramientas":"Tools","Construido en WordPress con Elementor.":"Built with WordPress and Elementor.","Diseño web · Landing":"Web design · Landing page","Página completa":"Full page","La página completa":"The full page","Recorré el diseño de arriba hacia abajo.":"Explore the full design from top to bottom.","Diseño completo de la landing de REGAM":"Full landing page design for REGAM","Estructura":"Structure","La página ordena el mensaje de la empresa en bloques claros.":"The page presents the company’s message in clearly defined sections.","Portada con la propuesta de valor: “Somos desarrollo”":"Hero section featuring the value proposition: “We are development”","Emprendimientos en curso, en carrusel":"A carousel of current developments","Invertí con REGAM: el proceso en seis etapas, de la demanda a la operación":"Invest with REGAM: a six-stage process, from demand analysis to operation","Trayectoria, historia y cifras":"Company background, history and key figures","Formulario de contacto":"Contact form","Diseño completo de la landing de Politics":"Full landing page design for Politics","Una página sobria, con tipografía editorial y un acento dorado.":"A refined page with editorial typography and gold accents.","Portada: estrategia, comunicación y datos para construir liderazgo político":"Hero section: strategy, communication and data to build political leadership","Capacidades y servicios":"Capabilities and services","Politics insights: análisis y reflexión":"Politics insights: analysis and perspectives","Partners y mapa de sedes":"Partners and an office location map","Las piezas":"The designs","El video":"The video","Video vertical para redes.":"Portrait-format video for social media.","La marca":"The brand","Restyling":"Visual refresh","IA para anticipar el resultado":"Using AI to preview the result","Algunas piezas se pensaron con IA, específicamente con Gemini. Así se pudo mostrar el resultado de ciertos productos antes de la producción fotográfica, y el cliente pudo ver la estética que se buscaba.":"Some concepts were developed using AI, specifically Gemini. This made it possible to preview selected products before the photoshoot and show the client the intended visual direction.","Video de presentación en formato vertical.":"A portrait-format introductory video.","Videos verticales para las redes de Grandiet.":"Portrait-format videos for Grandiet’s social media channels.","Los videos":"The videos","Video horizontal de presentación corporativa.":"A landscape-format corporate introduction video.","Formato horizontal de 16:9.":"16:9 landscape format.","Más videos":"More videos","Más videos para redes":"More social media videos","Ecommerce Trama, Messi despedida, Objetivos semanales y Villa María Conecta.":"Ecommerce Trama, Messi farewell, Weekly goals and Villa María Conecta.","Diseño":"Design","IA":"AI","Recursos":"Resources","Presentaciones":"Presentations","Dic 2025 – hoy":"Dec 2025 – Present","Ago 2023 – 2025":"Aug 2023 – 2025","Oct 2022 – Jun 2023":"Oct 2022 – Jun 2023","Ago 2017 – Sep 2018":"Aug 2017 – Sep 2018","Agencia de publicidad":"Advertising agency","Agencia de marketing":"Marketing agency","Emprendimiento en Instagram":"Instagram business","Diseño y edición de piezas y videos audiovisuales para redes, campañas y anuncios. Presentaciones corporativas.":"Design and video editing for social media, campaigns and advertising. Corporate presentations.","Diseño gráfico y audiovisual para campañas digitales (Google Ads, Meta Ads). Diseño web con WordPress + Elementor. Presentaciones corporativas. IA generativa para storyboards y animaciones.":"Graphic design and video production for digital campaigns (Google Ads, Meta Ads). Web design with WordPress and Elementor. Corporate presentations. Generative AI for storyboards and animation.","Diseño, fotografía y edición de piezas audiovisuales para redes y campañas. Cronogramas de contenido, métricas y presentaciones para clientes. IA generativa para animaciones y materiales.":"Design, photography and video editing for social media and campaigns. Content calendars, performance metrics and client presentations. Generative AI for animation and creative assets.","Diseño, fotografía y edición de piezas para redes. Cronograma y seguimiento analítico de la cuenta.":"Design, photography and content editing for social media. Content scheduling and account analytics.","Diseño, fotografía y edición de piezas audiovisuales para redes y campañas. Cronogramas de contenido y métricas.":"Design, photography and video editing for social media and campaigns. Content calendars and performance metrics.","Licenciatura en Cine y Televisión":"Bachelor’s Degree in Film and Television","Universidad Nacional de Córdoba":"National University of Córdoba","Tecnicatura en Diseño Gráfico Digital":"University Technical Degree in Digital Graphic Design","Motion Graphics y Edición de video":"Motion Graphics & Video Editing","Diseño UX/UI":"UX/UI Design","Desarrollo Web":"Web Development","Marketing Digital y Social Media":"Digital Marketing & Social Media","Destacado":"Featured","Ver recorrido":"Explore project","Prompt utilizado":"Prompt used","Diseño completo":"Full design","▶ Recorrer":"▶ Explore","❚❚ Pausar":"❚❚ Pause","Página completa, desplazable":"Full page, scrollable","Recorrido del proyecto":"Project walkthrough","Recorrido":"Walkthrough","Shirley Giuliano · Diseñadora multimedia":"Shirley Giuliano · Multimedia designer","Portafolio de Shirley Giuliano, diseñadora multimedia: motion graphics y video, diseño gráfico, UX/UI y web, y social media.":"Shirley Giuliano’s multimedia design portfolio: motion graphics and video, graphic design, UX/UI and web, and social media.","Shirley Giuliano · Motion graphics, diseño gráfico y UX/UI":"Shirley Giuliano · Motion graphics, graphic design & UX/UI","PORTAFOLIO":"PORTFOLIO","Especialidades":"Specialities","Diseño gráfico":"Graphic design","Videos animados, identidades de marca, piezas editoriales y sitios web para empresas y agencias.":"Animated videos, brand identities, editorial design and websites for companies and agencies.","Ver el proyecto de Ecogas":"View the Ecogas project","Pausar video":"Pause video","Proyectos destacados":"Featured projects","Proyectos":"Featured","destacados":"projects","Motion graphics · Video":"Motion graphics · Video","Filtrá por área o abrí un proyecto para ver las piezas completas.":"Filter by area, or open a project to see the full work.","¿Buscás sumar diseño multimedia a tu equipo o tenés un proyecto en mente? Escribime.":"Looking to add a multimedia designer to your team, or have a project in mind? Get in touch.","Motion graphics y video":"Motion graphics & video","Animación de textos y gráficos, y edición de video para redes, YouTube y publicidad.":"Text and graphics animation, plus video editing for social media, YouTube and advertising.","Identidad y manuales de marca, revistas y papelería.":"Brand identity and guidelines, magazines and stationery.","Sitios y landing pages con la información ordenada para que cada visita encuentre lo que busca.":"Websites and landing pages organised so every visitor finds what they need.","Planificación y diseño de piezas para Instagram y anuncios.":"Content planning and design for Instagram and ads.","2.000 árboles":"2,000 trees","Gasista matriculado":"Licensed gas fitter","¿Te piden instalar una app?":"Asked to install an app?","Diseñadora gráfica · Agencia de publicidad":"Graphic designer · Advertising agency","Diseñadora multimedia · Agencia de marketing":"Multimedia designer · Marketing agency","Community manager · Software":"Community manager · Software","Emprendedora · Emprendimiento en Instagram":"Founder · Instagram business","Community manager · Agencia de publicidad":"Community manager · Advertising agency","Objetivo":"Goal","Qué hice":"My role","Reproducir video":"Play video","Contactame":"Contact me","Presentaciones corporativas.":"Corporate presentations.","Diseño de presentaciones en PowerPoint con recursos gráficos propios. Por confidencialidad con los clientes, estos trabajos no se publican.":"PowerPoint presentation design with custom graphics. Due to client confidentiality, this work is not published.","Cuatro videos con motion graphics en After Effects, que integran recursos generados con IA y video de archivo.":"Four motion graphics videos made in After Effects, combining AI-generated assets and stock footage.","Animación de textos, elementos gráficos, transiciones y logo, y composición de los videos.":"Animation of text, graphics, transitions and logo, plus video compositing.","After Effects · IA generativa · Video de archivo":"After Effects · Generative AI · Stock footage","Tres videos verticales y una presentación corporativa, animados en After Effects.":"Three portrait videos and a corporate introduction, animated in After Effects.","Serie de cuatro videos realizados con motion graphics en After Effects. En la composición se integraron recursos generados con IA y material de archivo.":"A series of four motion graphics videos made in After Effects. The compositions combine AI-generated assets and stock footage.","Los videos de base se generaron con IA y después se animaron en After Effects: textos, transiciones y animación del logo.":"The base footage was generated with AI and then animated in After Effects: text, transitions and logo animation.","Textos y elementos gráficos animados en After Effects, con imágenes de la web de Ecogas integradas a la animación.":"Text and graphics animated in After Effects, with images from the Ecogas website built into the animation.","Realizado a partir de video de archivo, con textos y gráficos animados en After Effects.":"Built from stock footage, with text and graphics animated in After Effects.","Motion graphics en After Effects, en formato horizontal 16:9.":"Motion graphics in After Effects, in 16:9 landscape format.","Motion graphics de los videos y diseño de las piezas para redes.":"Motion graphics for the videos and design of the social media pieces.","Videos y piezas para redes de Wepsys LATAM, empresa de tecnología y outsourcing. Los videos se realizaron íntegramente con motion graphics en After Effects.":"Videos and social media designs for Wepsys LATAM, a technology and outsourcing company. The videos were made entirely with motion graphics in After Effects.","Tipografía, formas y transiciones animadas en After Effects.":"Typography, shapes and transitions animated in After Effects.","Edición, animación de textos y composición de audio.":"Editing, text animation and audio composition.","After Effects · IA generativa · ElevenLabs · Video de archivo":"After Effects · Generative AI · ElevenLabs · Stock footage","Dos videos con tipografía animada, material de archivo e IA, y locución hecha con ElevenLabs.":"Two videos with animated typography, stock and AI footage, and a voice-over made with ElevenLabs.","Videos verticales para ISMC que combinan material de archivo y videos generados con IA. Las voces se crearon con ElevenLabs para componer el audio de cada pieza.":"Portrait-format videos for ISMC combining stock footage and AI-generated video. The voices were created with ElevenLabs to build the audio for each piece.","Imágenes de archivo y generadas con IA, textos animados y locución con voces de IA.":"Stock and AI-generated footage, animated text and an AI voice-over.","Diseño de los anuncios, y edición y animación del video.":"Ad design, plus video editing and animation.","Anuncios y video para una empresa de gestión y transporte de residuos, a partir de imágenes de archivo.":"Ads and a video for a waste management and transport company, built from stock imagery.","Piezas gráficas y audiovisuales para Envairo, empresa de gestión y transporte de residuos. Las herramientas se eligen según la complejidad de cada pieza.":"Graphic and video pieces for Envairo, a waste management and transport company. Tools are chosen according to the complexity of each piece.","Anuncios verticales diseñados en Illustrator y Figma.":"Portrait-format ads designed in Illustrator and Figma.","Edición, movimientos de cámara y elementos gráficos animados, y diseño de las piezas para redes.":"Editing, camera moves and animated graphics, plus design of the social media pieces.","Video de marca y piezas para redes, con una identidad visual construida desde la edición.":"A brand video and social media designs, with a visual identity built through editing.","Wooden es una marca de muebles y accesorios de madera para bebés y niños. El video parte de material propio de la marca y suma la voz de una creadora de contenido; la edición le da una identidad visual reconocible.":"Wooden makes wooden furniture and accessories for babies and children. The video uses the brand’s own footage and the voice of a content creator, with editing that gives it a recognisable visual identity.","Material filmado por la marca y locución de una actriz de voz. Los movimientos de cámara y los elementos gráficos se crearon en After Effects.":"Footage shot by the brand, with a voice-over by a voice actress. Camera moves and graphic elements were created in After Effects.","Creación de los elementos gráficos, animación y composición.":"Creation of graphic elements, animation and compositing.","Tres videos verticales para redes, con gráficos creados y compuestos en After Effects.":"Three portrait-format social media videos, with graphics created and composited in After Effects.","Videos verticales para las redes de Grandiet. Cada elemento gráfico se creó de forma individual y después se compuso y animó en After Effects.":"Portrait-format videos for Grandiet’s social media. Each graphic element was created individually, then composited and animated in After Effects.","Tres piezas de entre 8 y 27 segundos, compuestas y animadas en After Effects.":"Three pieces of between 8 and 27 seconds, composited and animated in After Effects.","Rediseño de los logos, identidad de marca y manual.":"Logo redesign, brand identity and guidelines.","Rediseño de la identidad de un club de fútbol y sus disciplinas, con su manual de marca.":"Identity redesign for a football club and its sports sections, with brand guidelines.","Rediseño de la identidad del Club Banda Norte: el escudo general y los logos de sus disciplinas, como fútbol, básquet, patín y tenis, reunidos en un manual de marca.":"Identity redesign for Club Banda Norte: the main crest and the logos of its sports sections, including football, basketball, skating and tennis, brought together in brand guidelines.","Los logos se diseñaron en Illustrator y las imágenes se compusieron en Photoshop. El manual muestra el paso del escudo actual al renovado, sus versiones, las identidades por disciplina y su construcción.":"The logos were designed in Illustrator and the images composited in Photoshop. The guidelines show the move from the current crest to the new one, its versions, the identity of each sport and the crest construction.","InDesign · Photoshop · IA generativa":"InDesign · Photoshop · Generative AI","Revista temática sobre plantas de interior, maquetada en InDesign.":"A themed magazine about indoor plants, laid out in InDesign.","Revista temática de cocina, maquetada en InDesign con fotos propias del paso a paso.":"A themed cooking magazine, laid out in InDesign with original step-by-step photos.","Apertura a página completa, texto en columnas y una grilla de fotos propias con el paso a paso, todo compuesto en InDesign.":"A full-page opener, text in columns and a grid of original step-by-step photos, all laid out in InDesign.","Portada y dobles páginas: títulos, columnas de texto e imágenes integradas a la composición.":"Cover and spreads: headlines, text columns and images integrated into the layout.","Diseño de las tarjetas.":"Card design.","Tarjetas personalizadas para una marca de alquiler de autos, diseñadas en Illustrator.":"Custom cards for a car rental brand, designed in Illustrator.","Tarjetas personalizadas para Avis Panamá, marca de alquiler de autos, diseñadas en Illustrator.":"Custom cards for Avis Panama, a car rental brand, designed in Illustrator.","Reuniones con el cliente, diseño en Figma, maquetación y publicación.":"Client meetings, design in Figma, build and launch.","Sitio con reservas y tienda, diseñado en Figma y desarrollado en WordPress con Elementor.":"A website with bookings and a shop, designed in Figma and built in WordPress with Elementor.","Sitio web para un estudio de Pilates en Barcelona. Se diseñó en Figma, a partir de reuniones con el cliente, y se maquetó y publicó en WordPress con Elementor.":"A website for a Pilates studio in Barcelona. It was designed in Figma following client meetings, then built and launched in WordPress with Elementor.","Reuniones con el cliente":"Client meetings","Diseño completo en Figma":"Full design in Figma","Maquetación en WordPress con Elementor":"Build in WordPress with Elementor","Publicación del sitio":"Website launch","Proceso":"Process","De la primera reunión al sitio publicado.":"From the first meeting to the live website.","Reuniones con el cliente, diseño en Figma y trabajo en conjunto con el programador.":"Client meetings, design in Figma and collaboration with the developer.","Landing para una desarrolladora inmobiliaria, diseñada en Figma y desarrollada junto a un programador.":"A landing page for a property developer, designed in Figma and built with a developer.","Landing page para REGAM, empresa de construcción y desarrollo inmobiliario de Córdoba con más de 50 años de trayectoria. El diseño se hizo en Figma y se entregó con sus especificaciones para el desarrollo.":"A landing page for REGAM, a construction and property development company from Córdoba with over 50 years of experience. It was designed in Figma and handed over with specifications for development.","Diseño de la página en Figma":"Page design in Figma","Especificaciones de diseño para el programador":"Design specifications for the developer","Trabajo en conjunto durante el desarrollo":"Collaboration during development","Del encuentro con el cliente a la entrega para desarrollo.":"From client meetings to developer handoff.","Landing para una consultora de comunicación política, diseñada en Figma y desarrollada junto a un programador.":"A landing page for a political communications consultancy, designed in Figma and built with a developer.","Landing page para POLITICS, compañía de comunicación y marketing político con sedes en Córdoba, Santo Domingo y Miami. El diseño se hizo en Figma y se entregó con sus especificaciones para el desarrollo.":"A landing page for POLITICS, a political communications and marketing company with offices in Córdoba, Santo Domingo and Miami. It was designed in Figma and handed over with specifications for development.","Diseño de piezas para redes y publicidad.":"Design of social media and advertising pieces.","Piezas para redes, pensadas para acompañar la publicidad de productos de tecnología.":"Social media designs created to support advertising for technology products.","Piezas para las redes de Globaltech, marca que vende tecnología online en todo el país. Se diseñaron para sumar a la publicidad de los productos a promocionar.":"Social media designs for Globaltech, a brand selling technology online nationwide. They were created to support advertising for the products being promoted.","Posts con consejos de uso y productos destacados, diseñados con Figma, Photoshop e Illustrator.":"Posts with practical tips and product highlights, designed with Figma, Photoshop and Illustrator.","Restyling de redes y piezas para promocionar productos de marroquinería.":"A social media refresh and designs promoting leather goods.","Restyling de las redes de Tienda Rodi, marca de marroquinería de Córdoba, con piezas que acompañan la publicidad de sus productos.":"A social media refresh for Tienda Rodi, a leather goods brand from Córdoba, with designs that support its product advertising.","Posts e historias con la fotografía de producto como eje, diseñados con Figma, Photoshop e Illustrator.":"Posts and Stories centred on product photography, designed with Figma, Photoshop and Illustrator.","Piezas estáticas diseñadas en Illustrator con imágenes propias de la marca, con un mismo estilo cálido en todas.":"Static pieces designed in Illustrator using the brand’s own images, all sharing the same warm style.","Edición de video, animación y creación de elementos gráficos.":"Video editing, animation and creation of graphic elements.","Cuatro videos verticales para redes. Según la pieza, combinan elementos animados creados en Photoshop o tomados de Canva, video de archivo e IA.":"Four portrait-format social media videos. Depending on the piece, they combine animated elements created in Photoshop or sourced from Canva, stock footage and AI.","Los elementos animados, como el dinosaurio, se crearon en Photoshop. La animación se trabajó en conjunto entre Photoshop y Premiere.":"The animated elements, such as the dinosaur, were created in Photoshop. The animation was developed across Photoshop and Premiere.","Realizado íntegramente con videos de archivo, animados en After Effects y Premiere.":"Made entirely with stock footage, animated in After Effects and Premiere.","Video realizado con imágenes de archivo, editado y animado en After Effects.":"A video built from stock imagery, edited and animated in After Effects.","Videos con motion graphics en After Effects y piezas para redes en Figma e Illustrator.":"Motion graphics videos made in After Effects, and social media pieces in Figma and Illustrator.","Algunas piezas se crearon en Figma y otras en Illustrator, con una línea gráfica oscura y tecnológica y el naranja de la marca como acento.":"Some pieces were created in Figma and others in Illustrator, with a dark, tech-inspired look and the brand’s orange as an accent.","Diseño editorial, maquetación y composición de imágenes.":"Editorial design, layout and image compositing.","Imágenes de archivo":"Stock images","Fotos propias":"Own photography","Revista temática dedicada a las plantas de interior. Se trabajó con imágenes de archivo editadas en Photoshop y la composición completa se hizo en InDesign.":"A themed magazine about houseplants. It uses stock images edited in Photoshop, and the full layout was done in InDesign.","Revista temática de cocina. Combina imágenes trabajadas en Photoshop y fotos propias, que muestran la receta con más claridad.":"A themed cooking magazine. It combines images edited in Photoshop with my own photos, which show the recipe more clearly.","Realizado directamente en After Effects.":"Made directly in After Effects.","Video realizado en After Effects. El personaje se creó y se animó con IA (Nano Banana).":"Video made in After Effects. The character was created and animated with AI (Nano Banana)."};
   var language='es', textRecords=new WeakMap(), attributeRecords=new WeakMap();
   var storageKey='shirley-portfolio-language';
   try{if(localStorage.getItem(storageKey)==='en')language='en'}catch(e){}
@@ -953,7 +1023,8 @@ $('#copy').addEventListener('click',function(){
     if(translated===undefined){
       translated=key
         .replace(/^(\d+) proyectos$/, '$1 projects')
-        .replace(/^(\d+) piezas( · \d+ video)?$/,function(_,n,video){return n+' designs'+(video?video:'')})
+        .replace(/^Ver los (\d+) proyectos$/,'View all $1 projects')
+        .replace(/^(\d+) piezas( · \d+ videos?)?$/,function(_,n,video){return n+' designs'+(video?video:'')})
         .replace(/^Reproducir: /,'Play: ')
         .replace(/^Ver el proyecto /,'View project ')
         .replace(/^Ampliar pieza (\d+) de (\d+)$/,'Enlarge design $1 of $2')
