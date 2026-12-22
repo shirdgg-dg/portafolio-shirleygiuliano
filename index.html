@@ -278,6 +278,7 @@ dialog[open]{animation:pop .35s cubic-bezier(.2,.9,.3,1.1)}
 .hero-roles{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-top:clamp(18px,2.2vw,28px)}
 .hero-roles li{padding:8px 15px;border-radius:999px;background:rgba(14,8,40,.42);border:1px solid rgba(255,255,255,.34);font-weight:600;font-size:clamp(.95rem,1.3vw,1.1rem)}
 .hero-roles+.tag{margin:18px auto 0}
+@media (max-width:720px){.hero-roles{flex-wrap:nowrap;gap:clamp(3px,1.2vw,8px)}.hero-roles li{padding:5px clamp(6px,2vw,14px);font-size:clamp(.56rem,2.85vw,.95rem);white-space:nowrap}}
 
 /* botón flotante de contacto */
 .fab{position:fixed;right:max(20px,env(safe-area-inset-right,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 20px);z-index:25;box-shadow:0 14px 30px -10px rgba(20,10,40,.55);opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .25s,transform .25s,visibility .25s}
